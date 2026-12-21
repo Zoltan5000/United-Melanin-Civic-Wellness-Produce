@@ -11,10 +11,12 @@ _The full list is in `open-questions.md`. Round 1 answers (first buyer, main pro
 ## Part A: needed to finish the website
 
 ### Prices (the site calls them all estimates and says to contact you for updated pricing)
-1. ⭐ **New price tiers.** You're remaking the tiers so buyers don't have to order as much to get mid-tier pricing. Send us, for pineapples, coconuts and watermelons: the price for each quantity range. Right now the site shows:
+1. ⭐ **New price tiers.** You're remaking the tiers so buyers don't have to order as much to get mid-tier pricing. Right now the site shows:
    - Pineapple: $1.35 each (300 to 499), dropping from 500, $0.85 each at 2,000+
-   - Coconut: $1.60 each (300 to 499), dropping from 500, $0.85 each at 1,000+
-   - Watermelon: $0.20/lb (300 to 499), dropping from 500, $0.15/lb at 1,000+ (priced per pound, the way U.S. wholesale does)
+   - Coconut: $1.50 each (300 to 499), dropping from 500, $0.85 each at 1,000+
+   - Watermelon: $2.50 to $3.50 each by size (300 to 499), dropping from 500, bulk price "ask us"
+   Send the new numbers, including a bulk price for watermelons.
+1a. ⭐ **"Includes packaging and transportation."** Transportation to the port in Ghana, or all the way to the East Coast? (A refrigerated container across the Atlantic costs thousands of dollars, so the site assumes only to the port. Ocean shipping, customs and delivery still show "set at consultation".) Does the pineapple price include these too?
 2. **Coconuts.** Young green coconuts or mature husked ones?
 3. **What the prices include.** Are these prices at the farm in Ghana, before shipping, or delivered?
 4. **Other fees.** Rough ranges for production, storage, shipping and customs. The estimate shows "set at consultation" for all of them.

@@ -15,25 +15,25 @@ window.PRICING = {
   products: {
     pineapple: {
       name: "Pineapple", plural: "pineapples",
-      unit: "each",
-      base: 1.35,      // 300 to 499. Earlier owner tier; confirm it still holds (see open-questions P8)
+      base: 1.35,      // 300 to 499. Earlier owner tier; owner is remaking tiers (open-questions P8)
       bulk: 0.85,      // owner: "more than 2,000 will be around 85 cents"
       bulkFrom: 2000
     },
     coconut: {
       name: "Coconut", plural: "coconuts",
-      unit: "each",
-      base: 1.60,      // owner: about 20 cedis = about $1.60 at Dec 2026 rates (owner confirmed 2026-12-21)
-      bulk: 0.85,      // owner: 1,000 or more
-      bulkFrom: 1000
+      base: 1.50,      // owner 2026-12-21: minimum 300 at about $1.50, includes packaging and transportation
+      bulk: 0.85,      // owner, earlier: 1,000 or more at about $0.85
+      bulkFrom: 1000,
+      includes: "packaging and transportation"
     },
     watermelon: {
       name: "Watermelon", plural: "watermelons",
-      unit: "lb",      // U.S. wholesale watermelon is traded by weight (bins), so we price per pound
-      base: 0.20,      // our estimate: below U.S. shipping-point bin prices of about $0.18-$0.30/lb (USDA, 2025)
-      bulk: 0.15,      // same ~30% volume drop as coconuts
+      baseLow: 2.50, baseHigh: 3.50, // owner 2026-12-21: minimum 300 at $2.50 to $3.50 depending on size
+      // ~ $0.17/lb for a typical 15-20 lb melon; U.S. shipping-point bins ran ~$0.18-$0.30/lb in 2025 (USDA)
+      sizeNote: "depending on size (about $0.17 per pound)",
+      bulk: null,      // no bulk price given; site says "ask us"
       bulkFrom: 1000,
-      lbLow: 15, lbHigh: 20 // typical melon weight used to turn a count into pounds
+      includes: "packaging and transportation"
     }
   },
 
@@ -41,7 +41,7 @@ window.PRICING = {
   fees: [
     { key: "production", name: "Production", detail: "Land maintenance and packaging", amount: null },
     { key: "logistics", name: "Logistics", detail: "Storage before and after shipping", amount: null },
-    { key: "shipping", name: "Shipping and customs", detail: "Container shipping, customs and port fees", amount: null },
+    { key: "shipping", name: "Shipping and customs", detail: "Container shipping, customs and port fees (any not already included)", amount: null },
     { key: "duties", name: "Import duties and tariffs", detail: "May be duty-free under AGOA, depending on the product and route. Your written quote shows the rate.", amount: null },
     { key: "delivery", name: "Delivery to you", detail: "Port or warehouse to your location", amount: null }
   ]

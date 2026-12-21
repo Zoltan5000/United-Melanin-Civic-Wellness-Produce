@@ -6,6 +6,13 @@ _Updated 2026-12-21. Answer inline under each question, or tell Claude and it wi
 
 **What the owner promised the buyer:** "a website with logistical operations to begin pushing for both now and into next season harvest production logistics." The site should show buyers how ordering, packing and shipping work this season and next.
 
+## Owner answers, round 3 (2026-12-21), now on the site
+- **Coconut:** minimum 300 at about **$1.50 each** (replaces $1.60). Bulk ($0.85 at 1,000+) kept from the earlier answer until the new tiers arrive.
+- **Watermelon:** minimum 300 at **$2.50 to $3.50 each, depending on size**. The site now prices per melon, as the owner gave it, and notes it's about $0.17/lb for a typical 15 to 20 lb melon. That's in line with, or a little under, U.S. shipping-point bin prices of about $0.18 to $0.30/lb (USDA, 2025). No bulk price given, so the site says "Ask us" for 1,000+ and "up to" for 500+.
+- **Coconut and watermelon prices include production services: packaging and transportation.** The estimate drops the separate "Production" line for these two. Shipping, customs and delivery still show "set at consultation".
+- **New question T1:** does "transportation" mean to the port in Ghana, or all the way to the East Coast? If it includes ocean shipping, the "Shipping and customs" line should change. (Industry note: a refrigerated container from West Africa to the U.S. costs thousands of dollars, so 300 watermelons at $2.50 to $3.50 delivered would be unusual. Most likely "transportation" means to the port.) ⚠️
+- **New question T2:** bulk price for watermelons (500+ and 1,000+)?
+
 ## Owner answers, round 2 (2026-12-21), now on the site
 - **First buyer:** storefront owners, street vendors and people who sell fruit such as watermelons. They want pineapples, coconuts and watermelons.
 - **Main produce:** pineapples, watermelons and coconuts. Cassava and plantains are also offered.
