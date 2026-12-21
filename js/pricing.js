@@ -2,7 +2,7 @@
 // A value of null means "not confirmed yet": the site shows "Set at consultation".
 // Source: "Financial Details & Structure" PDF (Dec 2026).
 window.PRICING = {
-  consultationFee: 99, // negotiable, per the PDF
+  consultationFee: 99, // credited toward the buyer's first order (owner decision 2026-12-21)
   pineapple: {
     tiers: [
       { min: 10000, max: Infinity, perUnit: 0.85, label: "10,000 or more" },

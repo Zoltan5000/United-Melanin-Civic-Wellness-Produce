@@ -32,7 +32,7 @@ These three block the pineapple launch. Each one also appears in its own section
 16. Prices or tiers for every other product?
 17. Dollar amounts (or ranges) for Production, Logistics/warehousing, and Shipping & Customs fees? Who pays duties?
 18. Should estimates be shown as a range ("est. $X–$Y") with a "non-binding estimate" disclaimer? (Recommended.) ⚠️
-19. $99 consultation fee: refundable? Credited toward an order? What does "negotiable" mean in practice? Paid online before booking? ⚠️
+19. $99 consultation fee. **Decided 2026-12-21: credited toward the first order** (site updated). Still open: is it refunded if we can't supply the product (for example, if USDA doesn't approve Ghana pineapple)? Does the credit expire? Is it paid online before booking? ⚠️
 20. Minimum order size? Does it differ by state or by distance from the hub? Who is the buyer: households, stores, restaurants, churches/community groups?
 
 ### Pineapple (focus product)
@@ -61,7 +61,7 @@ C3. Should we request free CBP binding rulings to lock in the tariff classificat
 C4. Which Incoterm do we quote in: FOB Ghana, CIF East Coast port, or delivered with duties paid (DDP)?
 
 ### Wording decisions from the site audit (2026-12-21)
-A1. Keep "$99 and is negotiable" on the public site? Saying "negotiable" publicly invites everyone to haggle. Common alternatives: credit the fee toward the first order, or a stated lower fee for community groups.
+A1. ~~Keep "$99 and is negotiable"?~~ **Answered 2026-12-21:** the fee is credited toward the first order. "Negotiable" removed from the site.
 A2. The pineapple estimator currently tells buyers that 10,000 costs less than ~6,300–9,999 (see P2). Fixing the tiers is better than explaining the gap publicly.
 A3. Keep "first come, first served" in "How ordering works"? It only helps if there really is limited supply each harvest.
 A4. Brand spelling: the logo says "Melanations"; the repo says "Melanin". Which is correct for the site?
