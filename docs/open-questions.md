@@ -2,6 +2,13 @@
 
 _Updated 2026-12-21. Answer inline under each question, or tell Claude and it will update this file. ⚠️ = affects legality/compliance._
 
+## Top priority (keep until answered)
+These three block the pineapple launch. Each one also appears in its own section below.
+
+1. **Quote form destination (W2).** The quote form doesn't send anywhere yet. It checks the answers and shows a summary. Where should requests go: an email address, a form service (Formspree, Netlify Forms, Google Forms), or a CRM?
+2. **USDA approval for fresh pineapple from Ghana (P1).** Still unconfirmed. The USDA ACIR database is blocked from this work session, so a customs broker needs to check. If it isn't approved, fresh pineapple can't be imported at all. ⚠️
+3. **Price drop at 10,000 (P2).** With the current prices, 10,000 pineapples ($8,500) cost less in total than any order between about 6,300 and 9,999. For example, 8,000 cost $10,800. The site shows buyers a note about this for now. Is it intended, or should the tiers be smoothed?
+
 ## Business and brand
 1. What is the exact business name for the site: "World Class International", "United Melanations Civic Wellness Centers", or "United Melanin Civic Wellness Produce"? Is it a registered entity (LLC/corp/nonprofit), and in which state? ⚠️
 2. Who is the third-party supplier (name, Ghana registration)? Can we name them on the site?
