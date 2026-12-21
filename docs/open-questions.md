@@ -15,7 +15,7 @@ Three estimated tiers for every product: 300 to 499, 500 to 999, 1,000 or more. 
 | Coconut | $1.50 (owner) | $1.20 | $0.95 |
 | Watermelon | $2.50 to $3.50 by size (owner) | $2.00 to $2.85 | $1.60 to $2.20 |
 
-**Decided:** coconuts $0.95 at 1,000+, and a fourth tier at **$0.85 each for 5,000 or more** (owner).
+**Decided:** coconuts $0.95 at 1,000+, and a fourth tier at **$0.85 each for 5,000 or more** (owner). Pineapple and watermelon got a matching 5,000+ tier, scaled like coconut's (about 10% below the 1,000 tier): pineapple **$0.75**, watermelon **$1.45 to $1.95**. Owner earlier called $0.85 pineapple's largest drop, so confirm $0.75.
 
 ## Owner answers, round 3 (2026-12-21), now on the site
 - **Coconut:** minimum 300 at about **$1.50 each** (replaces $1.60). Bulk ($0.85 at 1,000+) kept from the earlier answer until the new tiers arrive.

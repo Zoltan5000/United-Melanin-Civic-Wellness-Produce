@@ -293,6 +293,9 @@ fieldset { border: 0; padding: 0; margin: 0 0 1.1rem; }
 }
 .scale { display: grid; grid-template-columns: 1fr 1fr 1fr; font-size: .8rem; margin-top: 1.9rem; color: #4a5e52; }
 .scale span + span { border-left: 1px solid var(--line); padding-left: .35rem; }
+/* Keep the marker's label on screen at either end of the track */
+.marker.at-start::after { left: 0; transform: none; }
+.marker.at-end::after { left: auto; right: 0; transform: none; }
 @media (prefers-reduced-motion: reduce) { .marker { transition: none; } }
 @media (max-width: 600px) { .track { height: auto; min-height: 64px; } .track > .zone { padding: .4rem .5rem; font-size: .75rem; } .track > .zone b { font-size: .95rem; } }
 

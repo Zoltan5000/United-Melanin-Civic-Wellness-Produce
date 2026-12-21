@@ -85,7 +85,10 @@
     var pr = p.prices[tier];
     var totalText = range(q * pr[0], q * pr[1]);
 
-    marker.style.setProperty("--pos", position(q) + "%");
+    var pos = position(q);
+    marker.style.setProperty("--pos", pos + "%");
+    marker.classList.toggle("at-start", pos < 12);
+    marker.classList.toggle("at-end", pos > 88);
     marker.setAttribute("data-label", whole.format(q) + " " + p.plural);
     zones.forEach(function (z, i) { z.classList.toggle("active", i === tier); });
 

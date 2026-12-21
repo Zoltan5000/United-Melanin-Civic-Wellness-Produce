@@ -16,8 +16,8 @@ window.PRICING = {
   products: {
     pineapple: {
       name: "Pineapple", plural: "pineapples",
-      tierStarts: [300, 500, 1000],
-      prices: [[1.35, 1.35], [1.10, 1.10], [0.85, 0.85]] // 1.35 earlier owner tier; 0.85 owner; 1.10 our midpoint estimate
+      tierStarts: [300, 500, 1000, 5000],
+      prices: [[1.35, 1.35], [1.10, 1.10], [0.85, 0.85], [0.75, 0.75]] // 5,000+ scaled like coconut's (~10% below the 1,000 tier) // 1.35 earlier owner tier; 0.85 owner; 1.10 our midpoint estimate
     },
     coconut: {
       name: "Coconut", plural: "coconuts",
@@ -27,8 +27,8 @@ window.PRICING = {
     },
     watermelon: {
       name: "Watermelon", plural: "watermelons",
-      tierStarts: [300, 500, 1000],
-      prices: [[2.50, 3.50], [2.00, 2.85], [1.60, 2.20]], // 2.50-3.50 by size, owner; others scaled from pineapple
+      tierStarts: [300, 500, 1000, 5000],
+      prices: [[2.50, 3.50], [2.00, 2.85], [1.60, 2.20], [1.45, 1.95]], // 2.50-3.50 by size, owner; others scaled from pineapple
       sizeNote: "depending on size",
       includes: "packaging and transportation"
     }
