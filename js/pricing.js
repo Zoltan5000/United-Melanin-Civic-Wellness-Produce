@@ -11,21 +11,23 @@ window.PRICING = {
   consultationFee: 99, // included in the buyer's first payment (owner decision)
   minOrder: 300,
   step: 100,
-  tierStarts: [300, 500, 1000],
-
-  // prices: [300-499, 500-999, 1,000+], each [low, high] per item (low = high unless size varies)
+  // Each product: tierStarts (where each price begins) and prices, each [low, high] per item
+  // (low = high unless price depends on size).
   products: {
     pineapple: {
       name: "Pineapple", plural: "pineapples",
+      tierStarts: [300, 500, 1000],
       prices: [[1.35, 1.35], [1.10, 1.10], [0.85, 0.85]] // 1.35 earlier owner tier; 0.85 owner; 1.10 our midpoint estimate
     },
     coconut: {
       name: "Coconut", plural: "coconuts",
-      prices: [[1.50, 1.50], [1.20, 1.20], [0.95, 0.95]], // 1.50 owner; others scaled from pineapple
+      tierStarts: [300, 500, 1000, 5000],
+      prices: [[1.50, 1.50], [1.20, 1.20], [0.95, 0.95], [0.85, 0.85]], // 1.50 owner; 0.85 at 5,000+ owner; others scaled from pineapple
       includes: "packaging and transportation"
     },
     watermelon: {
       name: "Watermelon", plural: "watermelons",
+      tierStarts: [300, 500, 1000],
       prices: [[2.50, 3.50], [2.00, 2.85], [1.60, 2.20]], // 2.50-3.50 by size, owner; others scaled from pineapple
       sizeNote: "depending on size",
       includes: "packaging and transportation"

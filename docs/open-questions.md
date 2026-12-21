@@ -15,7 +15,7 @@ Three estimated tiers for every product: 300 to 499, 500 to 999, 1,000 or more. 
 | Coconut | $1.50 (owner) | $1.20 | $0.95 |
 | Watermelon | $2.50 to $3.50 by size (owner) | $2.00 to $2.85 | $1.60 to $2.20 |
 
-Note: the owner earlier said coconuts were about $0.85 at 1,000+. Scaling from $1.50 gives $0.95. Change it in `js/pricing.js` if $0.85 is still right.
+**Decided:** coconuts $0.95 at 1,000+, and a fourth tier at **$0.85 each for 5,000 or more** (owner).
 
 ## Owner answers, round 3 (2026-12-21), now on the site
 - **Coconut:** minimum 300 at about **$1.50 each** (replaces $1.60). Bulk ($0.85 at 1,000+) kept from the earlier answer until the new tiers arrive.

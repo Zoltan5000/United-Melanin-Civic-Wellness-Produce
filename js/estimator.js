@@ -11,8 +11,9 @@
   var qtyLabel = document.getElementById("qty-label");
   var qtyError = document.getElementById("qty-error");
   var marker = document.getElementById("marker");
-  var zones = [document.querySelector(".t-base"), document.querySelector(".t-mid"), document.querySelector(".t-bulk")];
-  var scale = document.querySelectorAll(".scale span");
+  var track = document.querySelector(".track");
+  var scaleEl = document.querySelector(".scale");
+  var zones = [];
   var out = {
     tier: document.getElementById("out-tier"),
     price: document.getElementById("out-price"),
@@ -24,8 +25,7 @@
 
   var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
   var whole = new Intl.NumberFormat("en-US");
-  var T = P.tierStarts;
-  var LABELS = [whole.format(T[0]) + " to " + whole.format(T[1] - 1), whole.format(T[1]) + " to " + whole.format(T[2] - 1), whole.format(T[2]) + " or more"];
+  var T, LABELS; // set per product in drawTrack
 
   function each(pr) { return (pr[0] === pr[1] ? money.format(pr[0]) : money.format(pr[0]) + " to " + money.format(pr[1])) + " each"; }
   function range(a, b) { return Math.abs(a - b) < 0.005 ? money.format(a) : money.format(a) + " to " + money.format(b); }
@@ -43,18 +43,29 @@
     return tr;
   }
 
-  // Draw the three zones for the chosen product.
+  // Draw one zone per tier for the chosen product.
   function drawTrack(p) {
-    zones.forEach(function (z, i) { z.innerHTML = "<b>" + each(p.prices[i]) + "</b>" + LABELS[i]; });
-    scale.forEach(function (sp, i) { sp.textContent = whole.format(T[i]); });
+    T = p.tierStarts;
+    var n = T.length;
+    LABELS = T.map(function (t, i) { return i < n - 1 ? whole.format(t) + " to " + whole.format(T[i + 1] - 1) : whole.format(t) + " or more"; });
+    zones.forEach(function (z) { z.remove(); });
+    zones = T.map(function (t, i) {
+      var z = document.createElement("div");
+      z.className = "zone " + (i === 0 ? "t-base" : i === n - 1 ? "t-bulk" : i === 1 ? "t-mid" : "t-mid2");
+      z.innerHTML = "<b>" + each(p.prices[i]) + "</b>" + LABELS[i];
+      track.insertBefore(z, marker);
+      return z;
+    });
+    track.style.gridTemplateColumns = scaleEl.style.gridTemplateColumns = "repeat(" + n + ", 1fr)";
+    scaleEl.innerHTML = "";
+    T.forEach(function (t) { var sp = document.createElement("span"); sp.textContent = whole.format(t); scaleEl.appendChild(sp); });
   }
 
-  // Marker position: each zone is a third of the track.
+  // Marker position: each zone is an equal share of the track; the last runs to twice its start.
   function position(q) {
-    var third = 100 / 3;
-    if (q < T[1]) return (q - T[0]) / (T[1] - T[0]) * third;
-    if (q < T[2]) return third + (q - T[1]) / (T[2] - T[1]) * third;
-    return 2 * third + Math.min((q - T[2]) / T[2], 1) * third;
+    var n = T.length, w = 100 / n;
+    for (var i = 0; i < n - 1; i++) if (q < T[i + 1]) return i * w + (q - T[i]) / (T[i + 1] - T[i]) * w;
+    return (n - 1) * w + Math.min((q - T[n - 1]) / T[n - 1], 1) * w;
   }
 
   function render() {
@@ -69,7 +80,8 @@
     qtyError.hidden = valid;
     if (!valid) return;
 
-    var tier = q < T[1] ? 0 : q < T[2] ? 1 : 2;
+    var tier = 0;
+    while (tier < T.length - 1 && q >= T[tier + 1]) tier++;
     var pr = p.prices[tier];
     var totalText = range(q * pr[0], q * pr[1]);
 
@@ -95,7 +107,7 @@
     tot.className = "total";
     out.ledger.appendChild(tot);
 
-    if (tier < 2) {
+    if (tier < T.length - 1) {
       var next = p.prices[tier + 1];
       out.nudge.hidden = false;
       out.nudge.textContent = "At " + whole.format(T[tier + 1]) + " or more, the estimate drops to " + each(next) + ".";
