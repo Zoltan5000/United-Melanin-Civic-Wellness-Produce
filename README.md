@@ -3,6 +3,7 @@
 Website for price estimates, product information, and consultation requests for Ghanaian farm goods shipped to the U.S. East Coast.
 
 - [Research notes](docs/research.md): similar businesses, regulatory map, pricing data
+- [Buyer profile](docs/buyer-profile.md): who buys, what they need, what it means for the site
 - [Open questions](docs/open-questions.md): running list of decisions we need from the owner
 
 ## Site

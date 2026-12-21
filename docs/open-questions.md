@@ -44,6 +44,14 @@ P5. Is the price per unit FOB Ghana (buyer pays shipping from there), or deliver
 P6. Which port in Ghana, which U.S. port, and who books the refrigerated containers?
 P7. Is there a minimum order to fill a refrigerated container (roughly 4,000 to 5,000 pineapples per 40-ft container, depending on size)?
 
+### Buyers (from docs/buyer-profile.md)
+B1. Which buyer type matters most to you: grocery stores, churches/co-ops, restaurants, families, or wholesalers? The site currently leads with stores and community groups.
+B2. Is the $0.85/$1.35 pineapple price **at origin in Ghana (FOB)** or **delivered**? Costa Rica supplies about 90% of U.S. pineapple at roughly $1.00–$1.30 per fruit at origin, so this decides whether we compete on price or on story.
+B3. Pineapple variety (Sugarloaf, MD2, Smooth Cayenne)? A sweet Ghanaian variety could be the selling point.
+B4. Can we get farmer stories, farm photos, and how farmers are paid? (This is the strongest selling point for churches and co-ops.)
+B5. Should households pay a lower consultation fee than businesses, or none?
+B6. Do you want a WhatsApp contact option? Many diaspora store owners do business there.
+
 ## Logistics
 21. Port of entry: Newark/Elizabeth, Baltimore, Savannah, or another? Which Ghana port: Tema or Takoradi?
 21a. Which East Coast states do we serve at launch: all of them from Maine to Florida, or a starting set (e.g., NY, NJ, DC/MD/VA, PA, GA)? Each state where we store, repack, or sell may need its own license. ⚠️

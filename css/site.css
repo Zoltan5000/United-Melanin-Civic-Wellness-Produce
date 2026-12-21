@@ -342,3 +342,9 @@ dl dd { margin: .2rem 0 0; max-width: var(--measure); }
   .track > .zone b { font-size: .85rem; }
   .scale { font-size: .72rem; margin-top: 2.1rem; }
 }
+
+/* Buyer types (home) */
+.buyers { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 2rem; margin-top: 1.5rem; }
+.buyers > div { border-top: 3px solid var(--blue); padding-top: 1rem; }
+.buyers p { font-size: .975rem; }
+.buyers a { font-weight: 600; }
