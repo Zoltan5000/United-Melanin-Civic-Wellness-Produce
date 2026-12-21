@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price estimates | African Produce Logistics</title>
+<meta name="description" content="Estimated prices for pineapples, watermelons and coconuts from small farms in Ghana. See what goes into the delivered price.">
+<meta name="claude:search" content="A draft website for African Produce Logistics and Production Services (M.N., Melanation Services), which ships pineapples, watermelons, coconuts and Ghanaian pantry goods from small farms in Ghana to buyers on the U.S. East Coast. Visitors read product and food-safety information, estimate an order with a tiered price bar and cost breakdown, and request a consultation. White and green with warm brown accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="stripe" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><strong>African Produce Logistics</strong><span>and Production Services · M.N.</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="other-goods.html">Fresh produce</a></li>
+        <li><a href="estimate.html" aria-current="page">Price estimates</a></li>
+        <li><a href="shelf-stable.html">Shelf-stable</a></li>
+        <li class="nav-sub"><a href="canned-jarred.html">Canned and jarred</a></li>
+        <li><a href="logistics.html">Seasons and shipping</a></li>
+        <li><a href="fda-concerns.html">Food safety</a></li>
+        <li class="nav-cta"><a href="quote.html">Request a quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page-head tone-pine">
+  <div class="wrap">
+    <span class="tone" aria-hidden="true"></span>
+    <h1>Price estimates</h1>
+    <p class="lead">Pineapples, watermelons and coconuts. The more you order, the less each one costs.</p>
+    <p class="note avail"><strong>These are estimates</strong> from our last visit to the farms. Prices change with the harvest and the exchange rate. <a href="quote.html">Contact us for updated pricing.</a></p>
+  </div>
+</div>
+
+<section class="tint" aria-labelledby="est-h">
+  <div class="wrap">
+    <h2 id="est-h" class="visually-hidden">Estimate your order</h2>
+
+    <div class="tiers" aria-hidden="true">
+      <div class="track">
+        <div class="marker" id="marker" data-label=""></div>
+      </div>
+      <div class="scale"></div>
+    </div>
+
+    <div class="estimator">
+      <form class="panel" id="estimate-form" novalidate>
+        <div class="field">
+          <label for="product">Product</label>
+          <select id="product" name="product">
+            <option value="pineapple">Pineapples</option>
+            <option value="watermelon">Watermelons</option>
+            <option value="coconut">Coconuts</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="qty" id="qty-label">How many?</label>
+          <input id="qty" name="qty" type="number" inputmode="numeric" min="300" step="100" value="1000" aria-describedby="qty-hint qty-error">
+          <p class="hint" id="qty-hint">Orders go in lots of 100, starting at 300.</p>
+          <p class="error" id="qty-error" hidden>Enter 300 or more, in lots of 100 (for example 300, 400, 500).</p>
+        </div>
+        <div class="field">
+          <label for="state">Deliver to</label>
+          <select id="state" name="state">
+            <option value="">Choose a state</option>
+            <option>Maine</option><option>New Hampshire</option><option>Massachusetts</option>
+            <option>Rhode Island</option><option>Connecticut</option><option selected>New York</option>
+            <option>New Jersey</option><option>Pennsylvania</option><option>Delaware</option>
+            <option>Maryland</option><option>Washington, DC</option><option>Virginia</option>
+            <option>North Carolina</option><option>South Carolina</option><option>Georgia</option>
+            <option>Florida</option>
+          </select>
+        </div>
+      </form>
+
+      <div class="panel" aria-live="polite">
+        <p class="fine" id="out-tier"></p>
+        <p class="callout-price" id="out-price"></p>
+        <p id="out-price-note"></p>
+        <p class="note" id="out-nudge" hidden></p>
+        <div class="table-wrap">
+          <table class="ledger">
+            <caption>Cost breakdown</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col" class="num">Amount</th></tr></thead>
+            <tbody id="ledger-body"></tbody>
+          </table>
+        </div>
+        <p class="fine">An estimate, not a final price. Quantities depend on the harvest. Contact us for updated pricing.</p>
+        <div class="actions"><a class="btn" id="to-quote" href="quote.html">Request a quote for this order</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="table-h">
+  <div class="wrap">
+    <h2 id="table-h">Estimated prices</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Product</th><th scope="col">300 to 499</th><th scope="col">500 to 999</th><th scope="col">1,000 to 4,999</th><th scope="col">5,000 or more</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Pineapples</th><td>$1.35 each</td><td>$1.10 each</td><td>$0.85 each</td><td>$0.75 each</td></tr>
+          <tr><th scope="row">Coconuts</th><td>$1.50 each</td><td>$1.20 each</td><td>$0.95 each</td><td>$0.85 each</td></tr>
+          <tr><th scope="row">Watermelons</th><td>$2.50 to $3.50 each</td><td>$2.00 to $2.85 each</td><td>$1.60 to $2.20 each</td><td>$1.45 to $1.95 each</td></tr>
+          <tr><th scope="row">Cassava and plantains</th><td colspan="4">Ask for pricing</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Coconut and watermelon prices include packaging and transportation. Watermelon prices depend on the size of the fruit, which varies from harvest to harvest.</p>
+    <p class="fine">Estimates from our last visit to the farms. Other fees are set at your consultation. The minimum order is about 300 pieces and is open to discussion. <a href="quote.html">Contact us for updated pricing.</a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h4>African Produce Logistics and Production Services</h4>
+      <p>Food from small farms in Ghana, for buyers on the U.S. East Coast.</p>
+      <p class="fine">All prices are estimates, not final prices. Contact us for updated pricing. Orders depend on harvest availability and are confirmed in writing.</p>
+    </div>
+    <div>
+      <h4>Products</h4>
+      <ul>
+        <li><a href="other-goods.html">Fresh produce</a></li>
+        <li><a href="estimate.html">Price estimates</a></li>
+        <li><a href="shelf-stable.html">Shelf-stable goods</a></li>
+        <li><a href="canned-jarred.html">Canned and jarred</a></li>
+        <li><a href="logistics.html">Seasons and shipping</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="quote.html">Request a quote</a></li>
+        <li><a href="fda-concerns.html">Food safety</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+      </ul>
+    </div>
+    <div class="footer-logo">
+      <img src="img/logo.webp" width="320" height="292" alt="United Melanation, African Produce and Logistical Services logo">
+      <p class="fine">Part of M.N. (Melanation Services)<br>From Ghana to the world</p>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/pricing.js"></script>
+<script src="js/estimator.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

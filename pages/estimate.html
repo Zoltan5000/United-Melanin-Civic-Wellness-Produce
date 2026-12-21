@@ -1,0 +1,92 @@
+Price estimates
+Estimated prices for pineapples, watermelons and coconuts from small farms in Ghana. See what goes into the delivered price.
+estimate
+js/pricing.js, js/estimator.js
+---
+<div class="page-head tone-pine">
+  <div class="wrap">
+    <span class="tone" aria-hidden="true"></span>
+    <h1>Price estimates</h1>
+    <p class="lead">Pineapples, watermelons and coconuts. The more you order, the less each one costs.</p>
+    <p class="note avail"><strong>These are estimates</strong> from our last visit to the farms. Prices change with the harvest and the exchange rate. <a href="quote.html">Contact us for updated pricing.</a></p>
+  </div>
+</div>
+
+<section class="tint" aria-labelledby="est-h">
+  <div class="wrap">
+    <h2 id="est-h" class="visually-hidden">Estimate your order</h2>
+
+    <div class="tiers" aria-hidden="true">
+      <div class="track">
+        <div class="marker" id="marker" data-label=""></div>
+      </div>
+      <div class="scale"></div>
+    </div>
+
+    <div class="estimator">
+      <form class="panel" id="estimate-form" novalidate>
+        <div class="field">
+          <label for="product">Product</label>
+          <select id="product" name="product">
+            <option value="pineapple">Pineapples</option>
+            <option value="watermelon">Watermelons</option>
+            <option value="coconut">Coconuts</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="qty" id="qty-label">How many?</label>
+          <input id="qty" name="qty" type="number" inputmode="numeric" min="300" step="100" value="1000" aria-describedby="qty-hint qty-error">
+          <p class="hint" id="qty-hint">Orders go in lots of 100, starting at 300.</p>
+          <p class="error" id="qty-error" hidden>Enter 300 or more, in lots of 100 (for example 300, 400, 500).</p>
+        </div>
+        <div class="field">
+          <label for="state">Deliver to</label>
+          <select id="state" name="state">
+            <option value="">Choose a state</option>
+            <option>Maine</option><option>New Hampshire</option><option>Massachusetts</option>
+            <option>Rhode Island</option><option>Connecticut</option><option selected>New York</option>
+            <option>New Jersey</option><option>Pennsylvania</option><option>Delaware</option>
+            <option>Maryland</option><option>Washington, DC</option><option>Virginia</option>
+            <option>North Carolina</option><option>South Carolina</option><option>Georgia</option>
+            <option>Florida</option>
+          </select>
+        </div>
+      </form>
+
+      <div class="panel" aria-live="polite">
+        <p class="fine" id="out-tier"></p>
+        <p class="callout-price" id="out-price"></p>
+        <p id="out-price-note"></p>
+        <p class="note" id="out-nudge" hidden></p>
+        <div class="table-wrap">
+          <table class="ledger">
+            <caption>Cost breakdown</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col" class="num">Amount</th></tr></thead>
+            <tbody id="ledger-body"></tbody>
+          </table>
+        </div>
+        <p class="fine">An estimate, not a final price. Quantities depend on the harvest. Contact us for updated pricing.</p>
+        <div class="actions"><a class="btn" id="to-quote" href="quote.html">Request a quote for this order</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="table-h">
+  <div class="wrap">
+    <h2 id="table-h">Estimated prices</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Product</th><th scope="col">300 to 499</th><th scope="col">500 to 999</th><th scope="col">1,000 to 4,999</th><th scope="col">5,000 or more</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Pineapples</th><td>$1.35 each</td><td>$1.10 each</td><td>$0.85 each</td><td>$0.75 each</td></tr>
+          <tr><th scope="row">Coconuts</th><td>$1.50 each</td><td>$1.20 each</td><td>$0.95 each</td><td>$0.85 each</td></tr>
+          <tr><th scope="row">Watermelons</th><td>$2.50 to $3.50 each</td><td>$2.00 to $2.85 each</td><td>$1.60 to $2.20 each</td><td>$1.45 to $1.95 each</td></tr>
+          <tr><th scope="row">Cassava and plantains</th><td colspan="4">Ask for pricing</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Coconut and watermelon prices include packaging and transportation. Watermelon prices depend on the size of the fruit, which varies from harvest to harvest.</p>
+    <p class="fine">Estimates from our last visit to the farms. Other fees are set at your consultation. The minimum order is about 300 pieces and is open to discussion. <a href="quote.html">Contact us for updated pricing.</a></p>
+  </div>
+</section>
