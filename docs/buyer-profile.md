@@ -120,3 +120,6 @@ Added to `open-questions.md` as B1–B6.
 - Fresh Produce Association, pineapple market report 2025: https://www.freshproduce.com/siteassets/files/reports/global-trade/2025/pineapple_annual_market_report_2025.pdf
 - Tridge, U.S. pineapple wholesale prices: https://www.tridge.com/intelligences/pineapple/US
 - Tridge, pineapple price overview: https://www.tridge.com/intelligences/pineapple/price
+
+## Update 2026-12-21: the first buyer
+The owner's first buyer is **storefront owners, street vendors and fruit sellers** (for example, people who sell watermelons). They want **pineapples, coconuts and watermelons**. The home page now lists "Street vendors and fruit stands" first, and the quote form has that buyer type.

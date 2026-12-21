@@ -6,13 +6,40 @@ _Updated 2026-12-21. Answer inline under each question, or tell Claude and it wi
 
 **What the owner promised the buyer:** "a website with logistical operations to begin pushing for both now and into next season harvest production logistics." The site should show buyers how ordering, packing and shipping work this season and next.
 
+## Owner answers, round 2 (2026-12-21), now on the site
+- **First buyer:** storefront owners, street vendors and people who sell fruit such as watermelons. They want pineapples, coconuts and watermelons.
+- **Main produce:** pineapples, watermelons and coconuts. Cassava and plantains are also offered.
+- **Sizes:** no small/medium/large. Sizes vary, so size grades were removed.
+- **Order rules:** orders go in lots of 100. The minimum is about 300 pieces (depends on the item, negotiable). The price starts to drop at 500. Everything ships in containers.
+- **Price estimates** (from the owner's last visit; the site says "estimate" and "contact us for updated pricing" next to every price):
+  - Pineapple: about $0.85 each for 2,000 or more.
+  - Coconut: about $1.20 each (owner: "20 cedis"); $0.85 each for 1,000 or more.
+  - Watermelon: owner said "about the same as coconuts". That doesn't hold up, since a watermelon weighs ~10× a coconut. U.S. wholesale trades watermelon by weight (bins), so the site prices it per pound: **$0.20/lb, or $0.15/lb at 1,000 or more** (our estimate; see P11).
+- **Farms (L1 answered):** Volta Region, Kumasi (Ashanti Region), Cape Coast (Central Region), and in and around Accra (Greater Accra). The site names those four regions.
+- **Seasons:** produce grows all year, so dates are estimates. The team goes now to do production work so buyers can get a shipment in **February or March 2027 at the latest**.
+- **Route:** Ghana to a Caribbean port, then to East Coast final destinations, in containers.
+- **Consultation fee:** included in the first payment.
+- **Business name:** "African Produce Logistics and Production Services". Incorporated entity: "UM" (United Melanin). Logo received (now in the footer).
+- **Email idea:** "Quotes.UMAPLServices" (see W2 note below).
+
+### New questions from round 2
+- **P8.** Pineapple 300 to 499: is **$1.35 each** still right? (It's the old 2,500 to 9,999 price; the site uses it as the standard price.)
+- **P9.** Coconut: 20 cedis is about **$1.60 to $1.70** at December 2026 rates (about 11.8 to 12.6 cedis per dollar), not $1.20. Which price is right? Are these young green coconuts or mature husked ones? Mature ones keep much longer.
+- **P10.** Between 500 and the bulk level (pineapple 2,000, coconut and watermelon 1,000), what is the price? The site shows a range for now.
+- **P11.** Watermelon: confirm $0.20/lb → $0.15/lb. Also: a whole watermelon keeps about 2 to 3 weeks even when cooled (UC Davis), and the container trip is 3 to 6+ weeks with a Caribbean stop. Has this been shipped successfully before? Watermelons are heavy and cheap per pound, so freight may cost more than the fruit; U.S. shipping-point prices were about $0.18 to $0.30/lb in 2025. ⚠️
+- **P12.** USDA approval also has to be checked for **watermelon and coconut from Ghana**, not just pineapple. ⚠️
+- **R8.** Caribbean route: which island and port? Does the produce stay sealed in the same container on a through bill of lading? (That matters for keeping duty-free AGOA treatment.) Is the Tortola-then-air idea dropped? ⚠️
+- **R9.** To arrive by February or March, when must the container leave Ghana, and what is the last day a buyer can order for it?
+- **B7.** Brand spelling: the PDF says "United Melanations", the logo says "United Melanation", and the owner said "United Melanin". Which is the legal name of the incorporated company? The site uses the logo's spelling for now. ⚠️
+
 ## Top priority (keep until answered)
 These block the pineapple launch. Each one also appears in its own section below.
 
-1. **Quote form destination (W2).** **Decided 2026-12-21: Formspree (free, 50 requests/month) sending to the owner's email.** Waiting on: the owner signs up at formspree.io and sends the form ID. Switching to Web3Forms (250/month free) later is a one-line change.
+1. **Quote form destination (W2).** Owner suggested the name "Quotes.UMAPLServices": as a free Gmail that would be `quotes.umaplservices@gmail.com`; on a domain it would be `quotes@umaplservices.com`. **Decided 2026-12-21: Formspree (free, 50 requests/month) sending to the owner's email.** Waiting on: the owner signs up at formspree.io and sends the form ID. Switching to Web3Forms (250/month free) later is a one-line change.
 2. **USDA approval for fresh pineapple from Ghana (P1).** Still unconfirmed. The USDA ACIR database is blocked from this work session, so a customs broker needs to check. If it isn't approved, fresh pineapple can't be imported at all. ⚠️
+5. **Coconut price (P9), watermelon shipping (P11), USDA for all three fruits (P12), brand spelling (B7).** See round 2 above.
 3. ~~**Price drop at 10,000 (P2).**~~ **Answered 2026-12-21:** keep the tiers; the estimator shows it as a savings tip.
-4. **Farm location (L1).** What does "Cape Coastal farms of West Africa" in the PDF mean? Are the farms around **Cape Coast, Ghana** (Central Region, Ghana's top pineapple area, home of Cape Coast Castle), elsewhere in Ghana, or in other West African countries? The site says just "Ghana" until this is confirmed. If farms are outside Ghana, import rules differ by country. ⚠️
+4. ~~**Farm location (L1).**~~ **Answered (round 2):** Volta, Ashanti (Kumasi), Central (Cape Coast) and Greater Accra. Original question: what does "Cape Coastal farms of West Africa" in the PDF mean? Are the farms around **Cape Coast, Ghana** (Central Region, Ghana's top pineapple area, home of Cape Coast Castle), elsewhere in Ghana, or in other West African countries? The site says just "Ghana" until this is confirmed. If farms are outside Ghana, import rules differ by country. ⚠️
 
 ### Farm location (added 2026-12-21)
 L1. **Where exactly are the farms?** The PDF says "Cape Coastal farms of West Africa", which earlier drafts read as Cape Coast, Ghana. Are they around Cape Coast (Central Region), elsewhere in Ghana, or in other West African countries? The site now just says "Ghana". If any farms are outside Ghana, the import rules (USDA approval, AGOA, FDA alerts) differ by country. ⚠️

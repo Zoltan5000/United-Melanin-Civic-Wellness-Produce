@@ -1,14 +1,19 @@
-// Pineapple estimate: product cost from the PDF tiers, plus a line for each fee.
-// Fees without a confirmed amount are shown as "Set at consultation", never guessed.
+// Price estimate for the main produce (pineapple, coconut, watermelon).
+// Product cost comes from the estimate tiers in pricing.js; between the point where the
+// price starts to drop and the bulk price, a range is shown. Fees without a confirmed
+// amount are shown as "Set at consultation", never guessed.
 (function () {
   var P = window.PRICING;
   var form = document.getElementById("estimate-form");
   if (!P || !form) return;
 
+  var productInput = document.getElementById("product");
   var qtyInput = document.getElementById("qty");
+  var qtyLabel = document.getElementById("qty-label");
   var qtyError = document.getElementById("qty-error");
   var marker = document.getElementById("marker");
-  var zones = { weight: document.querySelector(".t-weight"), mid: document.querySelector(".t-mid"), bulk: document.querySelector(".t-bulk") };
+  var zones = [document.querySelector(".t-base"), document.querySelector(".t-mid"), document.querySelector(".t-bulk")];
+  var scale = document.querySelectorAll(".scale span");
   var out = {
     tier: document.getElementById("out-tier"),
     price: document.getElementById("out-price"),
@@ -20,32 +25,10 @@
 
   var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
   var whole = new Intl.NumberFormat("en-US");
-  var SCALE_MAX = 15000; // the track shows 0 to 15,000 units
+  var D = P.dropStartsAt;
 
-  function tierFor(q) {
-    for (var i = 0; i < P.pineapple.tiers.length; i++) {
-      var t = P.pineapple.tiers[i];
-      if (q >= t.min && q <= t.max) return t;
-    }
-    return null;
-  }
-
-  function val(name) {
-    var el = form.elements[name];
-    if (!el) return "";
-    if (el.length && !el.tagName) { // radio group
-      for (var i = 0; i < el.length; i++) if (el[i].checked) return el[i].value;
-      return "";
-    }
-    return el.value;
-  }
-
-  function cell(text, sub) {
-    var td = document.createElement("td");
-    td.textContent = text;
-    if (sub) { var s = document.createElement("span"); s.className = "sub"; s.textContent = sub; td.appendChild(s); }
-    return td;
-  }
+  function rate(p, n) { return money.format(n) + (p.unit === "lb" ? "/lb" : " each"); }
+  function range(a, b, fmt) { return Math.abs(a - b) < 0.005 ? fmt(a) : fmt(a) + " to " + fmt(b); }
 
   function row(name, detail, amountText, chip) {
     var tr = document.createElement("tr");
@@ -60,67 +43,78 @@
     return tr;
   }
 
+  // Draw the three zones for the chosen product.
+  function drawTrack(p) {
+    zones[0].innerHTML = "<b>" + rate(p, p.base) + "</b>" + whole.format(P.minOrder) + " to " + whole.format(D - 1);
+    zones[1].innerHTML = "<b>Price drops</b>" + whole.format(D) + " to " + whole.format(p.bulkFrom - 1);
+    zones[2].innerHTML = "<b>" + rate(p, p.bulk) + "</b>" + whole.format(p.bulkFrom) + " or more";
+    scale[0].textContent = whole.format(P.minOrder);
+    scale[1].textContent = whole.format(D);
+    scale[2].textContent = whole.format(p.bulkFrom);
+  }
+
+  // Marker position: each zone has its own stretch of the track (20% / 40% / 40%).
+  function position(p, q) {
+    if (q < D) return (q - P.minOrder) / (D - P.minOrder) * 20;
+    if (q < p.bulkFrom) return 20 + (q - D) / (p.bulkFrom - D) * 40;
+    return 60 + Math.min((q - p.bulkFrom) / p.bulkFrom, 1) * 40;
+  }
+
   function render() {
+    var key = productInput.value;
+    var p = P.products[key];
+    drawTrack(p);
+    qtyLabel.textContent = "How many " + p.plural + "?";
+
     var raw = qtyInput.value.trim();
     var q = Number(raw);
-    var valid = raw !== "" && Number.isInteger(q) && q >= 1;
+    var valid = raw !== "" && Number.isInteger(q) && q >= P.minOrder && q % P.step === 0;
     qtyInput.setAttribute("aria-invalid", valid ? "false" : "true");
     qtyError.hidden = valid;
     if (!valid) return;
 
-    var t = tierFor(q);
-    var pos = Math.min(q, SCALE_MAX) / SCALE_MAX * 100;
-    marker.style.setProperty("--pos", pos + "%");
-    marker.setAttribute("data-label", whole.format(q) + (q > SCALE_MAX ? "+" : "") + " units");
-    zones.weight.classList.toggle("active", q < 2500);
-    zones.mid.classList.toggle("active", q >= 2500 && q < 10000);
-    zones.bulk.classList.toggle("active", q >= 10000);
+    var tier = q < D ? 0 : q < p.bulkFrom ? 1 : 2;
+    var priceLow = [p.base, p.bulk, p.bulk][tier];
+    var priceHigh = [p.base, p.base, p.bulk][tier];
+    var amtLow = p.unit === "lb" ? q * p.lbLow : q;
+    var amtHigh = p.unit === "lb" ? q * p.lbHigh : q;
+    var subLow = amtLow * priceLow, subHigh = amtHigh * priceHigh;
 
-    out.tier.textContent = t.label;
+    marker.style.setProperty("--pos", position(p, q) + "%");
+    marker.setAttribute("data-label", whole.format(q) + " " + p.plural);
+    zones.forEach(function (z, i) { z.classList.toggle("active", i === tier); });
+
+    out.tier.textContent = tier === 2 ? "Bulk price" : tier === 1 ? "Price starts to drop at " + whole.format(D) : "Standard price";
+    out.price.textContent = range(subLow, subHigh, money.format);
+    var perText = Math.abs(priceLow - priceHigh) < 0.005 ? rate(p, priceLow) : money.format(priceLow) + " to " + rate(p, priceHigh);
+    var note = whole.format(q) + " " + p.plural + " at " + perText;
+    if (p.unit === "lb") note += ", about " + whole.format(amtLow) + " to " + whole.format(amtHigh) + " lb (" + p.lbLow + " to " + p.lbHigh + " lb per melon)";
+    out.priceNote.textContent = note + ", before fees.";
+
     out.ledger.innerHTML = "";
-    var subtotal = null;
-
-    if (t.perUnit != null) {
-      subtotal = q * t.perUnit;
-      out.price.textContent = money.format(subtotal);
-      out.priceNote.textContent = whole.format(q) + " pineapples at " + money.format(t.perUnit) + " each, before fees.";
-      out.ledger.appendChild(row("Pineapples", whole.format(q) + " × " + money.format(t.perUnit), money.format(subtotal)));
-    } else {
-      out.price.textContent = "Priced by weight";
-      out.priceNote.textContent = "Orders under 2,500 are priced per pound or kilo. The rate is set at your consultation.";
-      out.ledger.appendChild(row("Pineapples", whole.format(q) + " units, priced by weight", "Set at consultation", true));
-    }
-
-    var size = val("size");
-    var state = val("state");
-    P.pineapple.fees.forEach(function (f) {
-      var detail = f.detail;
-      if (f.key === "delivery" && state) detail = "Port or warehouse to " + state;
-      if (f.amount == null) out.ledger.appendChild(row(f.name, detail, "Set at consultation", true));
-      else { subtotal = (subtotal || 0) + f.amount; out.ledger.appendChild(row(f.name, detail, money.format(f.amount))); }
+    out.ledger.appendChild(row(p.name + " (estimate)", note, range(subLow, subHigh, money.format)));
+    var state = form.elements.state.value;
+    P.fees.forEach(function (f) {
+      var detail = f.key === "delivery" && state ? "Port or warehouse to " + state : f.detail;
+      out.ledger.appendChild(row(f.name, detail, "Set at consultation", true));
     });
-    out.ledger.appendChild(row("Consultation", "Credited toward your first order", money.format(P.consultationFee)));
-
-    var tot = document.createElement("tr");
+    out.ledger.appendChild(row("Consultation", "Included in your first payment", money.format(P.consultationFee)));
+    var tot = row("Total so far", "", range(subLow, subHigh, money.format) + " + fees");
     tot.className = "total";
-    var th = document.createElement("th"); th.scope = "row"; th.textContent = "Total so far";
-    tot.appendChild(th);
-    tot.appendChild(cell(subtotal != null ? money.format(subtotal) + " + fees" : "Set at consultation"));
     out.ledger.appendChild(tot);
 
-    // Between about 6,300 and 9,999 units, moving up to 10,000 costs less in total. Point that out.
-    if (q >= 2500 && q < 10000) {
-      var bulkTotal = 10000 * 0.85;
-      if (bulkTotal < subtotal) {
-        out.nudge.hidden = false;
-        out.nudge.textContent = "Order 10,000 and pay " + money.format(bulkTotal) + " at $0.85 each. That's " +
-          money.format(subtotal - bulkTotal) + " less than " + whole.format(q) + " at $1.35 each.";
-      } else out.nudge.hidden = true;
+    if (tier < 2) {
+      out.nudge.hidden = false;
+      out.nudge.textContent = "At " + whole.format(p.bulkFrom) + " or more, the estimate is " + rate(p, p.bulk) + ".";
     } else out.nudge.hidden = true;
 
-    var params = new URLSearchParams({ product: "Pineapple", qty: String(q), size: size, state: state });
+    var params = new URLSearchParams({ product: p.name, qty: String(q), state: state });
     out.quoteLink.href = "quote.html?" + params.toString();
   }
+
+  // Allow links like estimate.html?product=coconut
+  var pre = new URLSearchParams(location.search).get("product");
+  if (pre && P.products[pre]) productInput.value = pre;
 
   form.addEventListener("input", render);
   form.addEventListener("submit", function (e) { e.preventDefault(); render(); });

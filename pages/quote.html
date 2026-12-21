@@ -7,7 +7,7 @@ js/quote.js
   <div class="wrap">
     <span class="tone" aria-hidden="true"></span>
     <h1>Request a quote</h1>
-    <p class="lead">Tell us what you need and we'll contact you to set up a consultation. The $99 fee is credited toward your first order.</p>
+    <p class="lead">Tell us what you need and we'll contact you to set up a consultation. The $99 fee is included in your first payment.</p>
   </div>
 </div>
 
@@ -39,8 +39,9 @@ js/quote.js
           <label for="buyer">Who is buying?</label>
           <select id="buyer" name="buyer" aria-describedby="buyer-error">
             <option value="">Choose one</option>
-            <option>Household or family</option>
+            <option>Street vendor or fruit stand</option>
             <option>Grocery store or market</option>
+            <option>Household or family</option>
             <option>Restaurant or caterer</option>
             <option>Church, nonprofit or community group</option>
             <option>Distributor or wholesaler</option>
@@ -52,6 +53,8 @@ js/quote.js
           <select id="product" name="product" aria-describedby="product-error">
             <option value="">Choose one</option>
             <option>Pineapple</option>
+            <option>Watermelon</option>
+            <option>Coconut</option>
             <option>Fresh produce</option>
             <option>Shelf-stable goods</option>
             <option>Canned and jarred goods</option>
@@ -62,7 +65,8 @@ js/quote.js
 
         <div class="field">
           <label for="qty">Quantity</label>
-          <input id="qty" name="qty" type="number" min="1" inputmode="numeric" aria-describedby="qty-error">
+          <input id="qty" name="qty" type="number" min="1" inputmode="numeric" aria-describedby="qty-hint qty-error">
+          <p class="hint" id="qty-hint">Fresh produce goes in lots of 100, starting at about 300.</p>
           <p class="error" id="qty-error" hidden></p>
         </div>
         <div class="field">
@@ -75,15 +79,6 @@ js/quote.js
           </select>
         </div>
 
-        <fieldset class="field full">
-          <legend>Size (for fresh produce)</legend>
-          <div class="choice">
-            <label><input type="radio" name="size" value="Small"> Small</label>
-            <label><input type="radio" name="size" value="Medium"> Medium</label>
-            <label><input type="radio" name="size" value="Large"> Large</label>
-            <label><input type="radio" name="size" value="Not sure"> Not sure</label>
-          </div>
-        </fieldset>
 
         <div class="field">
           <label for="city">City (optional)</label>
@@ -106,7 +101,7 @@ js/quote.js
         <div class="field">
           <label for="harvest">Which harvest?</label>
           <select id="harvest" name="harvest">
-            <option>This season (next available shipment)</option>
+            <option>This season (arriving about February or March 2027)</option>
             <option>Reserve from next season's harvest</option>
             <option>Not sure yet</option>
           </select>
@@ -131,7 +126,7 @@ js/quote.js
         </div>
 
         <div class="field full">
-          <label class="check"><input type="checkbox" name="agree" id="agree" aria-describedby="agree-error"> I understand that estimates aren't final prices and that orders depend on harvest availability.</label>
+          <label class="check"><input type="checkbox" name="agree" id="agree" aria-describedby="agree-error"> I understand that prices are estimates, not final prices, and that orders depend on harvest availability.</label>
           <p class="error" id="agree-error" hidden></p>
         </div>
       </div>

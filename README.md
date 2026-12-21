@@ -14,7 +14,7 @@ A static site with no framework. Open `index.html` in a browser to view it.
 | Page | File |
 |---|---|
 | Home | `index.html` |
-| Pineapple estimate | `pineapple.html` |
+| Price estimates (pineapple, watermelon, coconut) | `estimate.html` |
 | Shelf-stable goods | `shelf-stable.html` |
 | Canned and jarred (under shelf-stable) | `canned-jarred.html` |
 | Fresh produce (other goods) | `other-goods.html` |

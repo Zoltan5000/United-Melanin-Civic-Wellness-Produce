@@ -227,3 +227,11 @@ No pricing yet for cassava, coconuts, plantains, or any Line B products.
 - USTR, AGOA reauthorization statement (Feb 2026): https://ustr.gov/about/policy-offices/press-office/press-releases/2026/february/statement-ambassador-jamieson-greer-reauthorization-african-growth-and-opportunity-act
 - GBC Ghana, one-year AGOA extension: https://www.gbcghanaonline.com/features/trump-signs-one-year-agoa-extension-with-retroactive-trade-benefits/2026/2/
 - NYS Ag & Markets licensing: https://agriculture.ny.gov/food-business-licensing
+
+## 3d. Watermelon and coconut pricing and shelf life (2026-12-21)
+- U.S. wholesale watermelon is quoted by the bin or carton, usually by count, not per melon at retail. USDA shipping-point reports in 2025 showed 24-inch seedless bins (45 count) at about $154 to $290. That's roughly **$0.18 to $0.30 per pound** for bins of about 800 to 1,000 lb. The site's estimate ($0.20/lb, $0.15/lb at 1,000+) is our own figure, set to match the coconut volume drop. The owner must confirm it.
+  - https://s3.amazonaws.com/barchart-news-store-prod/external_links/USDA/20251010-fvdtvmelon.pdf
+  - https://s3.amazonaws.com/barchart-news-store-prod/external_links/USDA/20251107-fvdtvmelon.pdf
+  - https://s3.amazonaws.com/barchart-news-store-prod/external_links/USDA/20251216-fvdtvmelon.pdf
+- Watermelon storage life: about 14 days at 15°C (59°F), and up to 21 days at 7 to 10°C (45 to 50°F); chilling injury below 7°C. That is short next to a 3- to 6-week voyage. (UC Davis Postharvest Center: https://postharvest.ucdavis.edu/node/8006 ; National Watermelon Promotion Board: https://watermelon.org/foodservice/selection-and-storage)
+- Exchange rate: about 11.8 to 12.6 cedis per US dollar in December 2026, depending on the channel. So 20 cedis is about $1.60 to $1.70. (https://www.modernghana.com/news/1554046/december-16-cedi-trades-at-gh1260-on-forex-mark.amp)

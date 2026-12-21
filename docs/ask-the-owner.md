@@ -1,6 +1,6 @@
-# Questions for the owner: first round
+# Questions for the owner: second round
 
-_The full list is in `open-questions.md`._
+_The full list is in `open-questions.md`. Round 1 answers (first buyer, main produce, farm regions, order sizes, route, fee, business name, logo) are now on the site._
 
 **What the site is for:** the owner told the first buyer they'd present "a website with logistical operations to begin pushing for both now and into next season harvest production logistics." Part A covers what's needed to finish the site for that. Part B can wait until before the first shipment.
 
@@ -8,34 +8,28 @@ _The full list is in `open-questions.md`._
 
 ## Part A: needed to finish the website
 
-### The first buyer
-1. **Who is the first buyer?** A store, restaurant, church group or distributor? Where are they (city and state)?
-2. **What do they want?** Which products (pineapple only, or others too), about how many, and by when?
-3. **When are you presenting the site to them,** and do you want it as a link they can open themselves?
+### Prices (the site calls them all estimates and says to contact you for updated pricing)
+1. ⭐ **Coconut price.** 20 cedis is about **$1.60 to $1.70** at today's rate (about 12 cedis to the dollar), not $1.20. Which price should the site show? Are they young green coconuts or mature husked ones?
+2. **Pineapple under 500.** The site shows **$1.35 each** for 300 to 499 and $0.85 each at 2,000 or more. Is $1.35 right?
+3. **Between 500 and bulk.** The price starts to drop at 500. What is it from 500 up to the bulk level (2,000 pineapples, 1,000 coconuts or watermelons)? The site shows a range for now.
+4. **Watermelon.** We priced it per pound, the way U.S. wholesale does: **$0.20/lb, or $0.15/lb at 1,000 or more** (about $3 to $4 per melon). Does that work?
+5. **What the prices include.** Are these prices at the farm in Ghana, before shipping, or delivered?
+6. **Other fees.** Rough ranges for production, storage, shipping and customs. The estimate shows "set at consultation" for all of them.
 
-### Logistics: now and next season
-3a. ⭐ **Farm location.** Where exactly are the farms? Around Cape Coast, elsewhere in Ghana, or in other West African countries? (The PDF says "Cape Coastal farms of West Africa".)
-4. **Next shipment.** When is the next shipment planned to leave Ghana? Which products are on it, and is there still room for this buyer's order?
-5. **Next season.** Which months do the farms harvest pineapple (and other fresh crops)? How far ahead must a buyer reserve from next season's harvest, and is a deposit required?
-6. **Route.** Should the site show shipping **straight to an East Coast port**, or the **Tortola (BVI) and air** route? (The Tortola route could cost the duty-free status, and USDA rules still apply. Air must go as booked cargo, not luggage.) Which Ghana port, and which U.S. port or airport?
-7. **Supply per harvest.** About how many pineapples can the farms supply each harvest?
-
-### Products and prices
-8. **What to list.** Which products can you actually supply now? We'll remove anything you can't.
-9. **Pineapple price meaning.** Is $0.85 / $1.35 per pineapple the price in Ghana before shipping, or delivered to the buyer?
-10. **Other fees.** Even rough ranges for production, storage, shipping and customs would help. Right now the estimate shows "set at consultation" for all of them.
-11. **Minimum order,** and for pantry goods, the case sizes (for example, 12 jars per case).
+### Shipping
+7. ⭐ **Caribbean stop.** Which island and port? Does the produce stay sealed in the same container the whole way? (To stay duty-free under AGOA, it generally has to.) Is the Tortola-then-airplane idea dropped?
+8. **February or March shipment.** When does the container leave Ghana, and what's the last day a buyer can order to be on it?
+9. **Watermelons at sea.** A whole watermelon keeps about 2 to 3 weeks even when cooled, and the trip may take 3 to 6 weeks or more. Have watermelons been shipped this way before?
 
 ### Contact and brand
-12. **Business names.** Is "World Class International" the company that sells and ships, under "United Melanations Civic Wellness Centers" as the parent brand? Which name goes on invoices?
-13. ⭐ **Domain and email.** Do you own a website domain? If not, which name should we buy? We'd set up **quotes@yourdomain** for quote requests. Then sign up free at **formspree.io** with that email, create a form, and send us the form ID (looks like `xyzabcd`) so the quote form can send to you.
-14. **Contact details to show.** Phone number, WhatsApp, and city or business address. Who is the contact person?
-15. **Logo and photos.** The logo as an image file, and photos of the farms, pineapples and packing.
+10. ⭐ **Company name spelling.** The PDF says "United Melanations", the logo says "United Melanation", and you said "United Melanin". Which is the legal name? The site uses the logo's spelling for now.
+11. ⭐ **Quote email.** For now, a free Gmail like **quotes.umaplservices@gmail.com** works. Later, a domain (for example **umaplservices.com**) gives **quotes@umaplservices.com**. Once the email exists, sign up free at **formspree.io** with it, create a form, and send us the form ID (looks like `xyzabcd`).
+12. **Contact details to show.** Phone, WhatsApp, city or business address, and the contact person.
+13. **Photos.** Farms, fruit and packing. The logo is now in the footer.
 
 ## Part B: needed before the first shipment
-16. ⭐ **USDA approval.** Has anyone confirmed that the USDA allows fresh pineapple from Ghana into the U.S.? If not, fresh pineapple can't be imported at all.
-17. **Variety and size.** Which pineapple variety? Roughly what does a small, medium and large one weigh?
-18. **Consultation fee.** If you can't supply the product, is the $99 refunded? Does the credit expire?
-19. **Tariffs.** If U.S. tariffs change while a shipment is at sea, who pays the difference: you or the buyer?
-20. **Short harvest.** If a harvest comes in short: partial delivery, refund, or a spot on the next shipment?
-21. **Team.** Who files the customs paperwork? Do you have a customs broker, freight forwarder and lawyer?
+14. ⭐ **USDA approval.** Has anyone confirmed the USDA allows fresh **pineapple, watermelon and coconut** from Ghana into the U.S.? If not, that fruit can't be imported.
+15. **Consultation fee.** If you can't supply the product, is the $99 refunded?
+16. **Tariffs.** If U.S. tariffs change while a shipment is at sea, who pays the difference?
+17. **Short harvest.** Partial delivery, refund, or a spot on the next shipment?
+18. **Team.** Who files the customs paperwork? Do you have a customs broker, freight forwarder and lawyer?

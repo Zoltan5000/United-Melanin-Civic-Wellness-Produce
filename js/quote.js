@@ -5,9 +5,9 @@
   var form = document.getElementById("quote-form");
   if (!form) return;
 
-  // Prefill from the pineapple estimator link
+  // Prefill from the price estimate link
   var params = new URLSearchParams(location.search);
-  ["product", "qty", "size", "state", "buyer", "harvest"].forEach(function (k) {
+  ["product", "qty", "state", "buyer", "harvest"].forEach(function (k) {
     var v = params.get(k);
     var el = form.elements[k];
     if (v && el) el.value = v;
@@ -71,7 +71,6 @@
       "Buyer type: " + fieldValue(form.elements.buyer),
       "Product: " + fieldValue(form.elements.product),
       "Quantity: " + fieldValue(form.elements.qty) + " " + fieldValue(form.elements.unit),
-      "Size grade: " + (fieldValue(form.elements.size) || "-"),
       "Deliver to: " + (fieldValue(form.elements.city) ? fieldValue(form.elements.city) + ", " : "") + fieldValue(form.elements.state),
       "Harvest: " + fieldValue(form.elements.harvest),
       "Needed by: " + (fieldValue(form.elements.date) || "-"),

@@ -9,10 +9,10 @@ HOT = '<script type="module">const h=self.claude?.hot,$=i=>document.getElementBy
 
 NAV = [
     ("home", "index.html", "Home", ""),
-    ("pineapple", "pineapple.html", "Pineapple", ""),
+    ("fresh", "other-goods.html", "Fresh produce", ""),
+    ("estimate", "estimate.html", "Price estimates", ""),
     ("shelf", "shelf-stable.html", "Shelf-stable", ""),
     ("jar", "canned-jarred.html", "Canned and jarred", "nav-sub"),
-    ("fresh", "other-goods.html", "Fresh produce", ""),
     ("logistics", "logistics.html", "Seasons and shipping", ""),
     ("fda", "fda-concerns.html", "Food safety", ""),
     ("quote", "quote.html", "Request a quote", "nav-cta"),
@@ -23,9 +23,9 @@ HEAD = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} | World Class International</title>
+<title>{title} | UM African Produce Logistics</title>
 <meta name="description" content="{desc}">
-<meta name="claude:search" content="A draft website for World Class International, a business that helps East Coast buyers order pineapples and Ghanaian pantry goods from farms in Ghana. Visitors read product and food-safety information, estimate a pineapple order with a tiered price bar and cost breakdown, and request a consultation. White and royal blue with warm brown accents.">
+<meta name="claude:search" content="A draft website for African Produce Logistics and Production Services (United Melanation), which ships pineapples, watermelons, coconuts and Ghanaian pantry goods from small farms in Ghana to buyers on the U.S. East Coast. Visitors read product and food-safety information, estimate an order with a tiered price bar and cost breakdown, and request a consultation. White and green with warm brown accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@ HEAD = """<!DOCTYPE html>
 <div class="draft"><div class="wrap"><p><strong>Draft site.</strong> Prices, product availability and certifications are still being confirmed. Nothing here is a final offer.</p></div></div>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><strong>World Class International</strong><span>United Melanations Civic Wellness Centers</span></a>
+    <a class="brand" href="index.html"><strong>African Produce Logistics</strong><span>and Production Services · United Melanation</span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul>
@@ -53,17 +53,17 @@ FOOT = """</main>
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <h4>World Class International</h4>
+      <h4>African Produce Logistics and Production Services</h4>
       <p>Food from small farms in Ghana, for buyers on the U.S. East Coast.</p>
-      <p class="fine">Estimates are not final prices. Orders depend on harvest availability and are confirmed in writing.</p>
+      <p class="fine">All prices are estimates, not final prices. Contact us for updated pricing. Orders depend on harvest availability and are confirmed in writing.</p>
     </div>
     <div>
       <h4>Products</h4>
       <ul>
-        <li><a href="pineapple.html">Pineapple</a></li>
+        <li><a href="other-goods.html">Fresh produce</a></li>
+        <li><a href="estimate.html">Price estimates</a></li>
         <li><a href="shelf-stable.html">Shelf-stable goods</a></li>
         <li><a href="canned-jarred.html">Canned and jarred</a></li>
-        <li><a href="other-goods.html">Fresh produce</a></li>
         <li><a href="logistics.html">Seasons and shipping</a></li>
       </ul>
     </div>
@@ -73,6 +73,10 @@ FOOT = """</main>
         <li><a href="quote.html">Request a quote</a></li>
         <li><a href="fda-concerns.html">Food safety</a></li>
       </ul>
+    </div>
+    <div class="footer-logo">
+      <img src="img/logo.webp" width="320" height="292" alt="United Melanation, African Produce and Logistical Services logo">
+      <p class="fine">United Melanation (UM)<br>From Ghana to the world</p>
     </div>
   </div>
 </footer>
