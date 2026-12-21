@@ -1,6 +1,6 @@
 // Consultation / quote request form.
 // Not connected to a backend yet: on submit it checks the fields and shows a summary
-// the visitor can copy. Connect a form service before launch (see docs/open-questions.md).
+// the visitor can copy. Connect a form service (Formspree) before launch.
 (function () {
   var form = document.getElementById("quote-form");
   if (!form) return;
