@@ -52,6 +52,12 @@ B4. Can we get farmer stories, farm photos, and how farmers are paid? (This is t
 B5. Should households pay a lower consultation fee than businesses, or none?
 B6. Do you want a WhatsApp contact option? Many diaspora store owners do business there.
 
+### Customs and duties
+C1. Who files the customs entries: us, the Ghana supplier, or a hired customs broker? If we file for our buyers, we need a broker's license or a broker. ⚠️
+C2. If U.S. tariffs change while an order is at sea, who pays the difference: us or the buyer? (The rate is set on the date goods enter the U.S., not the quote date.) ⚠️
+C3. Should we request free CBP binding rulings to lock in the tariff classification for pineapple and the main pantry products?
+C4. Which Incoterm do we quote in: FOB Ghana, CIF East Coast port, or delivered with duties paid (DDP)?
+
 ## Logistics
 21. Port of entry: Newark/Elizabeth, Baltimore, Savannah, or another? Which Ghana port: Tema or Takoradi?
 21a. Which East Coast states do we serve at launch: all of them from Maine to Florida, or a starting set (e.g., NY, NJ, DC/MD/VA, PA, GA)? Each state where we store, repack, or sell may need its own license. ⚠️

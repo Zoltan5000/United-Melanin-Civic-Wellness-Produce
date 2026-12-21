@@ -77,7 +77,14 @@ FDA's Ghana import-alert page lists alerts that can mean **Detention Without Phy
 
 ### Trade and tariffs
 - **AGOA**: *Corrected 2026-12-21.* The Feb 2026 one-year renewal (through Dec 31, 2026) was followed by a **two-year extension through Dec 31, 2028**. The Senate passed it 90–6 on Aug 8, 2026, and the House 370–48 in early Sept 2026, in the Continuing Appropriations and Extensions Act, 2027, signed Sept 2, 2026. Ghana remains eligible. Still to confirm: the public law number on congress.gov, and whether other tariffs apply on top of AGOA.
-- The 2025 universal ("reciprocal") tariff covered Ghana. Current rates must be confirmed per HTS code with the broker.
+- The 2025 universal ("reciprocal") tariff covered Ghana. Current rates must be confirmed per HTS code.
+- **Who sets the duty rate, and when** (added 2026-12-21):
+  - The rate that applies is the one **in effect on the date of entry** (19 CFR 141.69), not the date of the quote. So a quote can be wrong if tariffs change while goods are at sea.
+  - The **importer of record** is legally responsible for classifying goods with "reasonable care" (Tariff Act sec. 484). CBP makes the final call.
+  - A **licensed customs broker is not required** for an importer filing its own entries. It is required for anyone doing customs business *for someone else* (19 CFR Part 111). If we file entries on behalf of buyers, we need a license or a broker.
+  - **Free CBP binding rulings** (19 CFR Part 177) can lock in a product's classification in writing. Worth doing once for pineapple and for each main pantry product.
+  - Other federal fees on every ocean entry: **Merchandise Processing Fee** (0.3464% of value, with a minimum and maximum) and **Harbor Maintenance Fee** (0.125% of value). These belong in the "Shipping and customs" line.
+  - **Common practice in quotes:** state the Incoterm (FOB, CIF, DDP), the HTS code and duty rate assumed, the date the rate was checked, and who pays if the rate changes or CBP reclassifies. This goes in the written quote and terms, not in marketing copy.
 
 ### East Coast scope: ports and state rules
 - **Likely ports for Ghana cargo:** Port of NY/NJ (Newark/Elizabeth), Baltimore, Philadelphia, Norfolk (Virginia), Savannah, Charleston, Boston, Miami/Jacksonville. Carriers that serve Tema include Maersk, MSC, and CMA CGM. Freight sites quote roughly **18–28 days** of ocean transit, but these come from rate-marketing pages. Confirm with live carrier schedules.
@@ -120,6 +127,11 @@ Extra fee categories: Production (land maintenance and packaging), Logistics (wa
 No pricing yet for cassava, coconuts, plantains, or any Line B products.
 
 ## Sources
+- eCFR 19 CFR 141.69, applicable rates of duty: https://www.ecfr.gov/current/title-19/chapter-I/part-141/subpart-E/section-141.69
+- CBP, Reasonable Care (informed compliance): https://www.cbp.gov:443/sites/default/files/assets/documents/2020-Feb/icprescare2017revision.pdf
+- CBP, Rulings program: https://www.cbp.gov/trade/rulings
+- Everocean, DDP and importer of record: https://myeverocean.com/blog/ddp-shipping-usa-importer-of-record
+- The Money Pocket, importer landed cost guide (MPF/HMF): https://www.themoneypocket.com/articles/importer-landed-cost-guide
 - PPAI, Congress passes 2-year AGOA renewal: https://www.ppai.org/media-hub/house-passes-2-year-agoa-renewal/
 - Ecofin Agency, AGOA through 2028: https://www.ecofinagency.com/news-industry/0309-58602-us-congress-extends-agoa-through-2028-awaiting-trump-s-signature
 - CRS, AGOA overview: https://www.congress.gov/crs-product/IF10149
