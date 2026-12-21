@@ -4,6 +4,7 @@ Website for price estimates, product information, and consultation requests for 
 
 - [Research notes](docs/research.md): similar businesses, regulatory map, pricing data
 - [Buyer profile](docs/buyer-profile.md): who buys, what they need, what it means for the site
+- [Ask the owner: first round](docs/ask-the-owner.md): the 14 most important questions, short enough to send
 - [Open questions](docs/open-questions.md): running list of decisions we need from the owner
 
 ## Site
