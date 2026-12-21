@@ -13,6 +13,12 @@ These three block the pineapple launch. Each one also appears in its own section
 2. **USDA approval for fresh pineapple from Ghana (P1).** Still unconfirmed. The USDA ACIR database is blocked from this work session, so a customs broker needs to check. If it isn't approved, fresh pineapple can't be imported at all. ⚠️
 3. ~~**Price drop at 10,000 (P2).**~~ **Answered 2026-12-21:** keep the tiers; the estimator shows it as a savings tip.
 
+### First buyer (added 2026-12-21)
+FB1. Who is the first buyer (type, city/state), what products and quantity do they want, and by when?
+FB2. When will the owner present the site to them, and as a shareable link?
+FB3. When does the next shipment leave Ghana, what's on it, and is there room for this buyer?
+FB4. Contact details to show on the site: phone, WhatsApp, city or address, contact person. Logo as an image file.
+
 ## Business and brand
 1. **Brand structure.** Is **World Class International** the operating company that sells and ships, and **United Melanations Civic Wellness Centers** the incorporated parent or larger brand? What are the exact legal names, entity types (LLC, corporation, nonprofit), and states of registration? Which name goes on invoices, contracts and the site footer? ⚠️ (Spelling: use "Melanations", as in the source PDF.)
 1a. **Domain and email.** Does the business own a domain (for example unitedmelanations.org or .com)? If not, which name should the domain and email use? Recommended: role addresses such as quotes@ and info@ on the business domain, not a personal Gmail.

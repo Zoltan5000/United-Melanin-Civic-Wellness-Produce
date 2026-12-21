@@ -1,27 +1,38 @@
 # Questions for the owner: first round
 
-_The most important questions to ask first. The full list is in `open-questions.md`._
+_The full list is in `open-questions.md`._
 
-## To finish the website
-1. **Business names.** Is "World Class International" the company that sells and ships, under "United Melanations Civic Wellness Centers" as the parent brand? What are the exact legal names, and which name goes on invoices?
-2. **Domain and email.** Do you own a website domain (like unitedmelanations.org)? If yes, which one? If not, which name should we buy? We'd set up **quotes@yourdomain** to receive quote requests.
-3. **Photos.** Can you send photos of the farms, the pineapples, and packing? Real photos are what convince buyers.
+**What the site is for:** the owner told the first buyer they'd present "a website with logistical operations to begin pushing for both now and into next season harvest production logistics." Part A covers what's needed to finish the site for that. Part B can wait until before the first shipment.
 
-## Pineapple (first product)
-4. **USDA approval.** Has anyone confirmed that the USDA allows fresh pineapple from Ghana into the U.S.? If it isn't approved, fresh pineapple can't be imported at all.
-5. **Price meaning.** Is $0.85 / $1.35 per pineapple the price in Ghana before shipping, or delivered to the buyer?
-6. **Harvest.** Which months do the farms harvest pineapple, and about how many pineapples per harvest?
-7. **Variety and size.** Which pineapple variety (Sugarloaf, MD2, other)? Roughly what does a small, medium and large one weigh?
+## Part A: needed to finish the website
 
-## Shipping route
-8. **Tortola plan.** Why ship through Tortola (BVI) instead of straight to an East Coast port? Stopping there could cost the duty-free status, and USDA rules still apply.
-9. **Flights.** When you said you'd fly the produce to NYC, did you mean booked air cargo, or passengers carrying it as luggage? Commercial produce must go as cargo.
+### The first buyer
+1. **Who is the first buyer?** A store, restaurant, church group or distributor? Where are they (city and state)?
+2. **What do they want?** Which products (pineapple only, or others too), about how many, and by when?
+3. **When are you presenting the site to them,** and do you want it as a link they can open themselves?
 
-## Money and terms
-10. **Consultation fee.** If you can't supply the product, is the $99 refunded? Does the credit toward the first order expire?
-11. **Tariffs.** If U.S. tariffs change while a shipment is at sea, who pays the difference: you or the buyer?
-12. **Short harvest.** If a harvest comes in short, does the buyer get a partial delivery, a refund, or a spot on the next shipment?
+### Logistics: now and next season
+4. **Next shipment.** When is the next shipment planned to leave Ghana? Which products are on it, and is there still room for this buyer's order?
+5. **Next season.** Which months do the farms harvest pineapple (and other fresh crops)? How far ahead must a buyer reserve from next season's harvest, and is a deposit required?
+6. **Route.** Should the site show shipping **straight to an East Coast port**, or the **Tortola (BVI) and air** route? (The Tortola route could cost the duty-free status, and USDA rules still apply. Air must go as booked cargo, not luggage.) Which Ghana port, and which U.S. port or airport?
+7. **Supply per harvest.** About how many pineapples can the farms supply each harvest?
 
-## Who's on the team
-13. **Who files customs paperwork,** and do you have a customs broker or freight forwarder yet?
-14. **Lawyer.** Do you have a lawyer who can review the terms of sale and the privacy policy?
+### Products and prices
+8. **What to list.** Which products can you actually supply now? We'll remove anything you can't.
+9. **Pineapple price meaning.** Is $0.85 / $1.35 per pineapple the price in Ghana before shipping, or delivered to the buyer?
+10. **Other fees.** Even rough ranges for production, storage, shipping and customs would help. Right now the estimate shows "set at consultation" for all of them.
+11. **Minimum order,** and for pantry goods, the case sizes (for example, 12 jars per case).
+
+### Contact and brand
+12. **Business names.** Is "World Class International" the company that sells and ships, under "United Melanations Civic Wellness Centers" as the parent brand? Which name goes on invoices?
+13. **Domain and email.** Do you own a website domain? If not, which name should we buy? We'd set up **quotes@yourdomain** for quote requests.
+14. **Contact details to show.** Phone number, WhatsApp, and city or business address. Who is the contact person?
+15. **Logo and photos.** The logo as an image file, and photos of the farms, pineapples and packing.
+
+## Part B: needed before the first shipment
+16. **USDA approval.** Has anyone confirmed that the USDA allows fresh pineapple from Ghana into the U.S.? If not, fresh pineapple can't be imported at all.
+17. **Variety and size.** Which pineapple variety? Roughly what does a small, medium and large one weigh?
+18. **Consultation fee.** If you can't supply the product, is the $99 refunded? Does the credit expire?
+19. **Tariffs.** If U.S. tariffs change while a shipment is at sea, who pays the difference: you or the buyer?
+20. **Short harvest.** If a harvest comes in short: partial delivery, refund, or a spot on the next shipment?
+21. **Team.** Who files the customs paperwork? Do you have a customs broker, freight forwarder and lawyer?
