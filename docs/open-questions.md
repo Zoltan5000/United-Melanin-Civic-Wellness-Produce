@@ -6,6 +6,17 @@ _Updated 2026-12-21. Answer inline under each question, or tell Claude and it wi
 
 **What the owner promised the buyer:** "a website with logistical operations to begin pushing for both now and into next season harvest production logistics." The site should show buyers how ordering, packing and shipping work this season and next.
 
+## Tiers set (2026-12-21), now on the site
+Three estimated tiers for every product: 300 to 499, 500 to 999, 1,000 or more. Pineapple's biggest drop is to $0.85 at 1,000+ (owner). Coconut and watermelon are scaled from pineapple's tiers (about 18% off at 500, about 37% off at 1,000), as the owner asked.
+
+| | 300 to 499 | 500 to 999 | 1,000 or more |
+|---|---|---|---|
+| Pineapple | $1.35 | $1.10 (our midpoint) | $0.85 (owner) |
+| Coconut | $1.50 (owner) | $1.20 | $0.95 |
+| Watermelon | $2.50 to $3.50 by size (owner) | $2.00 to $2.85 | $1.60 to $2.20 |
+
+Note: the owner earlier said coconuts were about $0.85 at 1,000+. Scaling from $1.50 gives $0.95. Change it in `js/pricing.js` if $0.85 is still right.
+
 ## Owner answers, round 3 (2026-12-21), now on the site
 - **Coconut:** minimum 300 at about **$1.50 each** (replaces $1.60). Bulk ($0.85 at 1,000+) kept from the earlier answer until the new tiers arrive.
 - **Watermelon:** minimum 300 at **$2.50 to $3.50 each, depending on size**. The site now prices per melon, as the owner gave it, and notes it's about $0.17/lb for a typical 15 to 20 lb melon. That's in line with, or a little under, U.S. shipping-point bin prices of about $0.18 to $0.30/lb (USDA, 2025). No bulk price given, so the site says "Ask us" for 1,000+ and "up to" for 500+.

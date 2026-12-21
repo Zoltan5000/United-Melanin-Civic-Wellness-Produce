@@ -1,6 +1,5 @@
 // Price estimate for the main produce (pineapple, coconut, watermelon), all per item.
-// Product cost comes from the estimate tiers in pricing.js; between the point where the
-// price starts to drop and the bulk price, a range is shown. Fees without a confirmed
+// Product cost comes from the three estimate tiers in pricing.js. Fees without a confirmed
 // amount are shown as "Set at consultation", never guessed.
 (function () {
   var P = window.PRICING;
@@ -25,13 +24,11 @@
 
   var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
   var whole = new Intl.NumberFormat("en-US");
-  var D = P.dropStartsAt;
+  var T = P.tierStarts;
+  var LABELS = [whole.format(T[0]) + " to " + whole.format(T[1] - 1), whole.format(T[1]) + " to " + whole.format(T[2] - 1), whole.format(T[2]) + " or more"];
 
-  function rate(p, n) { return money.format(n) + " each"; }
-  function lo(p) { return p.baseLow != null ? p.baseLow : p.base; }
-  function hi(p) { return p.baseHigh != null ? p.baseHigh : p.base; }
-  function baseText(p) { return lo(p) === hi(p) ? rate(p, lo(p)) : money.format(lo(p)) + " to " + rate(p, hi(p)); }
-  function range(a, b, fmt) { return Math.abs(a - b) < 0.005 ? fmt(a) : fmt(a) + " to " + fmt(b); }
+  function each(pr) { return (pr[0] === pr[1] ? money.format(pr[0]) : money.format(pr[0]) + " to " + money.format(pr[1])) + " each"; }
+  function range(a, b) { return Math.abs(a - b) < 0.005 ? money.format(a) : money.format(a) + " to " + money.format(b); }
 
   function row(name, detail, amountText, chip) {
     var tr = document.createElement("tr");
@@ -48,25 +45,20 @@
 
   // Draw the three zones for the chosen product.
   function drawTrack(p) {
-    zones[0].innerHTML = "<b>" + baseText(p) + "</b>" + whole.format(P.minOrder) + " to " + whole.format(D - 1);
-    zones[1].innerHTML = "<b>Price drops</b>" + whole.format(D) + " to " + whole.format(p.bulkFrom - 1);
-    zones[2].innerHTML = "<b>" + (p.bulk != null ? rate(p, p.bulk) : "Ask us") + "</b>" + whole.format(p.bulkFrom) + " or more";
-    scale[0].textContent = whole.format(P.minOrder);
-    scale[1].textContent = whole.format(D);
-    scale[2].textContent = whole.format(p.bulkFrom);
+    zones.forEach(function (z, i) { z.innerHTML = "<b>" + each(p.prices[i]) + "</b>" + LABELS[i]; });
+    scale.forEach(function (sp, i) { sp.textContent = whole.format(T[i]); });
   }
 
   // Marker position: each zone is a third of the track.
-  function position(p, q) {
+  function position(q) {
     var third = 100 / 3;
-    if (q < D) return (q - P.minOrder) / (D - P.minOrder) * third;
-    if (q < p.bulkFrom) return third + (q - D) / (p.bulkFrom - D) * third;
-    return 2 * third + Math.min((q - p.bulkFrom) / p.bulkFrom, 1) * third;
+    if (q < T[1]) return (q - T[0]) / (T[1] - T[0]) * third;
+    if (q < T[2]) return third + (q - T[1]) / (T[2] - T[1]) * third;
+    return 2 * third + Math.min((q - T[2]) / T[2], 1) * third;
   }
 
   function render() {
-    var key = productInput.value;
-    var p = P.products[key];
+    var p = P.products[productInput.value];
     drawTrack(p);
     qtyLabel.textContent = "How many " + p.plural + "?";
 
@@ -77,21 +69,17 @@
     qtyError.hidden = valid;
     if (!valid) return;
 
-    var tier = q < D ? 0 : q < p.bulkFrom ? 1 : 2;
-    var priceHigh = tier === 2 && p.bulk != null ? p.bulk : hi(p);
-    var priceLow = tier === 0 ? lo(p) : p.bulk; // null when no bulk price is set
-    var subHigh = q * priceHigh, subLow = priceLow == null ? null : q * priceLow;
-    var totalText = subLow == null ? "Up to " + money.format(subHigh) : range(subLow, subHigh, money.format);
+    var tier = q < T[1] ? 0 : q < T[2] ? 1 : 2;
+    var pr = p.prices[tier];
+    var totalText = range(q * pr[0], q * pr[1]);
 
-    marker.style.setProperty("--pos", position(p, q) + "%");
+    marker.style.setProperty("--pos", position(q) + "%");
     marker.setAttribute("data-label", whole.format(q) + " " + p.plural);
     zones.forEach(function (z, i) { z.classList.toggle("active", i === tier); });
 
-    out.tier.textContent = tier === 2 && p.bulk != null ? "Bulk price" : tier >= 1 ? "Price starts to drop at " + whole.format(D) : "Standard price";
+    out.tier.textContent = "Tier: " + LABELS[tier];
     out.price.textContent = totalText;
-    var perText = priceLow == null ? "up to " + rate(p, priceHigh)
-      : Math.abs(priceLow - priceHigh) < 0.005 ? rate(p, priceLow) : money.format(priceLow) + " to " + rate(p, priceHigh);
-    var note = whole.format(q) + " " + p.plural + " at " + perText + (p.sizeNote ? ", " + p.sizeNote : "");
+    var note = whole.format(q) + " " + p.plural + " at " + each(pr) + (p.sizeNote ? ", " + p.sizeNote : "");
     out.priceNote.textContent = note + (p.includes ? ". Includes " + p.includes + "." : ", before fees.");
 
     out.ledger.innerHTML = "";
@@ -107,12 +95,10 @@
     tot.className = "total";
     out.ledger.appendChild(tot);
 
-    if (p.bulk == null) {
+    if (tier < 2) {
+      var next = p.prices[tier + 1];
       out.nudge.hidden = false;
-      out.nudge.textContent = "From " + whole.format(D) + ", the price starts to drop. Ask us for bulk pricing.";
-    } else if (tier < 2) {
-      out.nudge.hidden = false;
-      out.nudge.textContent = "At " + whole.format(p.bulkFrom) + " or more, the estimate is " + rate(p, p.bulk) + ".";
+      out.nudge.textContent = "At " + whole.format(T[tier + 1]) + " or more, the estimate drops to " + each(next) + ".";
     } else out.nudge.hidden = true;
 
     var params = new URLSearchParams({ product: p.name, qty: String(q), state: state });

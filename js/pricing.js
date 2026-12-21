@@ -3,36 +3,31 @@
 // says so next to every price and asks buyers to contact us for updated pricing.
 // A value of null means "not confirmed yet": the site shows "Set at consultation".
 //
-// How tiers work (owner, Dec 2026): orders go in lots of 100, minimum about 300 pieces
-// (negotiable). The price starts to drop at 500 and reaches the bulk price at `bulkFrom`.
-// Between 500 and bulkFrom the site shows a price range, not a single number.
+// Tiers (owner, 2026-12-21): orders go in lots of 100, minimum about 300 (negotiable).
+// Three estimated tiers for every product: 300-499, 500-999 and 1,000 or more.
+// Pineapple's largest drop is to $0.85 at 1,000+. Coconut and watermelon tiers are scaled
+// from pineapple's: the 500 tier is about 18% below the starting price, the 1,000 tier about 37% below.
 window.PRICING = {
   consultationFee: 99, // included in the buyer's first payment (owner decision)
   minOrder: 300,
   step: 100,
-  dropStartsAt: 500,
+  tierStarts: [300, 500, 1000],
 
+  // prices: [300-499, 500-999, 1,000+], each [low, high] per item (low = high unless size varies)
   products: {
     pineapple: {
       name: "Pineapple", plural: "pineapples",
-      base: 1.35,      // 300 to 499. Earlier owner tier; owner is remaking tiers (open-questions P8)
-      bulk: 0.85,      // owner: "more than 2,000 will be around 85 cents"
-      bulkFrom: 2000
+      prices: [[1.35, 1.35], [1.10, 1.10], [0.85, 0.85]] // 1.35 earlier owner tier; 0.85 owner; 1.10 our midpoint estimate
     },
     coconut: {
       name: "Coconut", plural: "coconuts",
-      base: 1.50,      // owner 2026-12-21: minimum 300 at about $1.50, includes packaging and transportation
-      bulk: 0.85,      // owner, earlier: 1,000 or more at about $0.85
-      bulkFrom: 1000,
+      prices: [[1.50, 1.50], [1.20, 1.20], [0.95, 0.95]], // 1.50 owner; others scaled from pineapple
       includes: "packaging and transportation"
     },
     watermelon: {
       name: "Watermelon", plural: "watermelons",
-      baseLow: 2.50, baseHigh: 3.50, // owner 2026-12-21: minimum 300 at $2.50 to $3.50 depending on size
-      // ~ $0.17/lb for a typical 15-20 lb melon; U.S. shipping-point bins ran ~$0.18-$0.30/lb in 2025 (USDA)
-      sizeNote: "depending on size (about $0.17 per pound)",
-      bulk: null,      // no bulk price given; site says "ask us"
-      bulkFrom: 1000,
+      prices: [[2.50, 3.50], [2.00, 2.85], [1.60, 2.20]], // 2.50-3.50 by size, owner; others scaled from pineapple
+      sizeNote: "depending on size",
       includes: "packaging and transportation"
     }
   },
