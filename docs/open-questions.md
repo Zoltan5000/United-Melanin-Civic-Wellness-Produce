@@ -55,8 +55,16 @@ B6. Do you want a WhatsApp contact option? Many diaspora store owners do busines
 ### Customs and duties
 C1. Who files the customs entries: us, the Ghana supplier, or a hired customs broker? If we file for our buyers, we need a broker's license or a broker. ⚠️
 C2. If U.S. tariffs change while an order is at sea, who pays the difference: us or the buyer? (The rate is set on the date goods enter the U.S., not the quote date.) ⚠️
+   - *What's normal (research 2026-12-21):* the **importer of record** pays CBP, so by default it's whoever imports. Under **FOB/CIF** the buyer usually imports and carries the risk. Under **DDP** (delivered, duties paid) the seller does, unless the contract has a **tariff adjustment clause**. Most sellers that act as importer now use one: the quote states the rate it assumes, and any change at entry is passed on at actual cost, shown as its own invoice line. Some add a cap, or let the buyer cancel above a set increase. Tariffs usually don't count as force majeure. A surcharge must match the real tariff cost (false or padded surcharges create legal risk), and in some states it becomes part of the taxable sale price.
+   - *Recommendation:* if we're the importer of record, use a pass-through clause at actual cost, itemized, with notice before the goods ship and a cancel option above an agreed increase. An attorney drafts the wording for the terms of sale.
 C3. Should we request free CBP binding rulings to lock in the tariff classification for pineapple and the main pantry products?
 C4. Which Incoterm do we quote in: FOB Ghana, CIF East Coast port, or delivered with duties paid (DDP)?
+
+### Wording decisions from the site audit (2026-12-21)
+A1. Keep "$99 and is negotiable" on the public site? Saying "negotiable" publicly invites everyone to haggle. Common alternatives: credit the fee toward the first order, or a stated lower fee for community groups.
+A2. The pineapple estimator currently tells buyers that 10,000 costs less than ~6,300–9,999 (see P2). Fixing the tiers is better than explaining the gap publicly.
+A3. Keep "first come, first served" in "How ordering works"? It only helps if there really is limited supply each harvest.
+A4. Brand spelling: the logo says "Melanations"; the repo says "Melanin". Which is correct for the site?
 
 ## Logistics
 21. Port of entry: Newark/Elizabeth, Baltimore, Savannah, or another? Which Ghana port: Tema or Takoradi?

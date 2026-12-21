@@ -127,6 +127,12 @@ Extra fee categories: Production (land maintenance and packaging), Logistics (wa
 No pricing yet for cassava, coconuts, plantains, or any Line B products.
 
 ## Sources
+- ICC, Using Incoterms to manage tariff risks (2025): https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf
+- Sheppard Mullin, allocation of tariff payments: https://www.sheppard.com/insights/blogs/understanding-the-allocation-of-tariff-payments
+- Foley, tariffs and your contracts (importer of record): https://www.foley.com/insights/publications/2025/08/tariffs-and-your-contracts-importer-of-record/
+- Hanson Bridgett, adjusting contracts for tariffs: https://hansonbridgett.com/publication/250421-0400-protecting-your-bottom-line
+- Katten, tariff surcharge disclosures: https://katten.com/tips-for-companies-crafting-tariff-surcharge-disclosures
+- Washington DOR, surcharges including tariffs (sales tax): https://dor.wa.gov/forms-publications/publications-subject/tax-topics/surcharges-including-tariffs
 - eCFR 19 CFR 141.69, applicable rates of duty: https://www.ecfr.gov/current/title-19/chapter-I/part-141/subpart-E/section-141.69
 - CBP, Reasonable Care (informed compliance): https://www.cbp.gov:443/sites/default/files/assets/documents/2020-Feb/icprescare2017revision.pdf
 - CBP, Rulings program: https://www.cbp.gov/trade/rulings
