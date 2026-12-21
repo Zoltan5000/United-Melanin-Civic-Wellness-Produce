@@ -23,7 +23,7 @@ window.PRICING = {
     coconut: {
       name: "Coconut", plural: "coconuts",
       unit: "each",
-      base: 1.20,      // owner: about 20 cedis, "about $1.20"; see open-questions P9 on the exchange rate
+      base: 1.60,      // owner: about 20 cedis = about $1.60 at Dec 2026 rates (owner confirmed 2026-12-21)
       bulk: 0.85,      // owner: 1,000 or more
       bulkFrom: 1000
     },
@@ -42,7 +42,7 @@ window.PRICING = {
     { key: "production", name: "Production", detail: "Land maintenance and packaging", amount: null },
     { key: "logistics", name: "Logistics", detail: "Storage before and after shipping", amount: null },
     { key: "shipping", name: "Shipping and customs", detail: "Container shipping, customs and port fees", amount: null },
-    { key: "duties", name: "Import duties and tariffs", detail: "Usually duty-free under AGOA. Your written quote shows the rate.", amount: null },
+    { key: "duties", name: "Import duties and tariffs", detail: "May be duty-free under AGOA, depending on the product and route. Your written quote shows the rate.", amount: null },
     { key: "delivery", name: "Delivery to you", detail: "Port or warehouse to your location", amount: null }
   ]
 };
