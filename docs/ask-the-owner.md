@@ -12,6 +12,7 @@ _The full list is in `open-questions.md`._
 3. **When are you presenting the site to them,** and do you want it as a link they can open themselves?
 
 ### Logistics: now and next season
+3a. **Farm location.** Where exactly are the farms? Around Cape Coast, elsewhere in Ghana, or in other West African countries? (The PDF says "Cape Coastal farms of West Africa".)
 4. **Next shipment.** When is the next shipment planned to leave Ghana? Which products are on it, and is there still room for this buyer's order?
 5. **Next season.** Which months do the farms harvest pineapple (and other fresh crops)? How far ahead must a buyer reserve from next season's harvest, and is a deposit required?
 6. **Route.** Should the site show shipping **straight to an East Coast port**, or the **Tortola (BVI) and air** route? (The Tortola route could cost the duty-free status, and USDA rules still apply. Air must go as booked cargo, not luggage.) Which Ghana port, and which U.S. port or airport?

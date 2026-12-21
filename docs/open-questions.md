@@ -13,6 +13,9 @@ These three block the pineapple launch. Each one also appears in its own section
 2. **USDA approval for fresh pineapple from Ghana (P1).** Still unconfirmed. The USDA ACIR database is blocked from this work session, so a customs broker needs to check. If it isn't approved, fresh pineapple can't be imported at all. ⚠️
 3. ~~**Price drop at 10,000 (P2).**~~ **Answered 2026-12-21:** keep the tiers; the estimator shows it as a savings tip.
 
+### Farm location (added 2026-12-21)
+L1. **Where exactly are the farms?** The PDF says "Cape Coastal farms of West Africa", which earlier drafts read as Cape Coast, Ghana. Are they around Cape Coast (Central Region), elsewhere in Ghana, or in other West African countries? The site now just says "Ghana". If any farms are outside Ghana, the import rules (USDA approval, AGOA, FDA alerts) differ by country. ⚠️
+
 ### First buyer (added 2026-12-21)
 FB1. Who is the first buyer (type, city/state), what products and quantity do they want, and by when?
 FB2. When will the owner present the site to them, and as a shareable link?
