@@ -7,7 +7,7 @@ These three block the pineapple launch. Each one also appears in its own section
 
 1. **Quote form destination (W2).** The quote form doesn't send anywhere yet. It checks the answers and shows a summary. Where should requests go: an email address, a form service (Formspree, Netlify Forms, Google Forms), or a CRM?
 2. **USDA approval for fresh pineapple from Ghana (P1).** Still unconfirmed. The USDA ACIR database is blocked from this work session, so a customs broker needs to check. If it isn't approved, fresh pineapple can't be imported at all. ⚠️
-3. **Price drop at 10,000 (P2).** With the current prices, 10,000 pineapples ($8,500) cost less in total than any order between about 6,300 and 9,999. For example, 8,000 cost $10,800. The site shows buyers a note about this for now. Is it intended, or should the tiers be smoothed?
+3. ~~**Price drop at 10,000 (P2).**~~ **Answered 2026-12-21:** keep the tiers; the estimator shows it as a savings tip.
 
 ## Business and brand
 1. What is the exact business name for the site: "World Class International", "United Melanations Civic Wellness Centers", or "United Melanin Civic Wellness Produce"? Is it a registered entity (LLC/corp/nonprofit), and in which state? ⚠️
@@ -37,7 +37,7 @@ These three block the pineapple launch. Each one also appears in its own section
 
 ### Pineapple (focus product)
 P1. **Ghana pineapple USDA status.** Is fresh pineapple from Ghana listed as approved in USDA's ACIR database (acir.aphis.usda.gov)? I couldn't reach the site from this session. A customs broker can check in minutes. If it's not approved, fresh pineapple can't be imported. ⚠️
-P2. **Price cliff.** With the current tiers, 10,000 pineapples ($8,500) cost less in total than about 6,300 to 9,999 ($8,500 to $13,499). Is that intended? Options: keep it, use marginal pricing, or add a middle tier. The estimator currently shows buyers a note about it.
+P2. **Answered 2026-12-21:** keep the tiers. Buyers between about 6,300 and 9,999 will usually order 10,000 instead, so make sure the supplier can fill 10,000-unit orders.
 P3. What's the per-pound/kilo rate for orders under 2,500, and roughly how much does a small, medium, or large pineapple weigh?
 P4. Variety (MD2, Smooth Cayenne, Sugarloaf)? Harvest seasons and how many fruits are available per harvest?
 P5. Is the price per unit FOB Ghana (buyer pays shipping from there), or delivered? This changes what the estimator adds on.
@@ -62,9 +62,9 @@ C4. Which Incoterm do we quote in: FOB Ghana, CIF East Coast port, or delivered 
 
 ### Wording decisions from the site audit (2026-12-21)
 A1. ~~Keep "$99 and is negotiable"?~~ **Answered 2026-12-21:** the fee is credited toward the first order. "Negotiable" removed from the site.
-A2. The pineapple estimator currently tells buyers that 10,000 costs less than ~6,300–9,999 (see P2). Fixing the tiers is better than explaining the gap publicly.
-A3. Keep "first come, first served" in "How ordering works"? It only helps if there really is limited supply each harvest.
-A4. Brand spelling: the logo says "Melanations"; the repo says "Melanin". Which is correct for the site?
+A2. **Answered 2026-12-21:** keep the tiers. The estimator now shows the gap as a savings tip ("Order 10,000 and pay $8,500…") instead of a warning.
+A3. **Answered 2026-12-21:** keep "first come, first served". Each harvest has limited supply.
+A4. **Answered 2026-12-21:** use the spelling in the source PDF, "United Melanations Civic Wellness Centers" (the site already does). The GitHub repo name ("United-Melanin-...") is separate and only matters if you want to rename it.
 
 ## Logistics
 21. Port of entry: Newark/Elizabeth, Baltimore, Savannah, or another? Which Ghana port: Tema or Takoradi?

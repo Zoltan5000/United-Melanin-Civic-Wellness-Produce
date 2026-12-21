@@ -108,13 +108,13 @@
     tot.appendChild(cell(subtotal != null ? money.format(subtotal) + " + fees" : "Set at consultation"));
     out.ledger.appendChild(tot);
 
-    // The PDF's tiers make 10,000 units cost less in total than 9,999. Say so plainly.
+    // Between about 6,300 and 9,999 units, moving up to 10,000 costs less in total. Point that out.
     if (q >= 2500 && q < 10000) {
       var bulkTotal = 10000 * 0.85;
       if (bulkTotal < subtotal) {
         out.nudge.hidden = false;
-        out.nudge.textContent = "Note: 10,000 pineapples cost " + money.format(bulkTotal) +
-          " at the bulk rate, which is less than your " + whole.format(q) + " at " + money.format(subtotal) + ". Ask about this at your consultation.";
+        out.nudge.textContent = "Order 10,000 and pay " + money.format(bulkTotal) + " at $0.85 each. That's " +
+          money.format(subtotal - bulkTotal) + " less than " + whole.format(q) + " at $1.35 each.";
       } else out.nudge.hidden = true;
     } else out.nudge.hidden = true;
 
