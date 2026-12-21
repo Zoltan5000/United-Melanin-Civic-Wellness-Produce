@@ -1,4 +1,4 @@
-# Research: Ghana → New York City food import website
+# Research: Ghana → U.S. East Coast food import website
 
 _Started 2026-12-21. Working notes. This is not legal advice. Every regulatory point here needs to be confirmed with a licensed U.S. customs broker and/or a food-import attorney before launch._
 
@@ -8,7 +8,7 @@ _Started 2026-12-21. Working notes. This is not legal advice. Every regulatory p
   1. read information about products sourced from Ghanaian farms through a **third-party supplier** that works directly with farmers,
   2. get a **price estimate** (from the tiers in the pricing PDF),
   3. **request a consultation** (phone, video, or in person; $99 fee, negotiable).
-- Route: Ghana (Cape Coast area / "Cape Coastal farms of West Africa") → U.S. East Coast port → New York City.
+- Route: Ghana (Cape Coast area / "Cape Coastal farms of West Africa") → U.S. East Coast port → buyers along the **East Coast** (updated 2026-12-21: scope widened from NYC only).
 - Brand on the PDF: **World Class International: United Melanations Civic Wellness Centers**. The repo is named "United-Melanin-Civic-Wellness-Produce". See the questions list.
 
 ### Two product lines (they fall under different rules)
@@ -22,13 +22,14 @@ Note: the chat calls Line B "perishable", but most of it is shelf-stable. That m
 
 ## 2. Similar businesses: what exists
 
-No one we found does exactly this: farmer-direct Ghanaian goods, a quote/consultation model, and a NYC focus. The nearby models are:
+No one we found does exactly this: farmer-direct Ghanaian goods, a quote/consultation model, and an East Coast focus. The nearby models are:
 
 | Model | Examples | What to borrow / avoid |
 |---|---|---|
 | U.S. online West African grocery (retail, ships nationwide) | My Sasun African Market (24-hour delivery claims), NigerianFoods.com | Product pages with clear photos, origin, and how each item is used. Avoid unverifiable speed claims. |
 | NYC African/Caribbean wholesale distributors | Listings on Food Co Directory, REKKI (NYC African wholesalers) | B2B buyers (stores, restaurants) expect a price list, minimum order, delivery area, and terms. |
 | Ghana-side B2B export marketplaces | Tridge (Ghana supplier directory), EximNext ("Request Quotation", palm oil minimum order 20 metric tons) | A "Request a quote" flow with quantity, Incoterms (FOB/CIF), and destination fields fits our consultation model. |
+| East Coast African importers/distributors | Wilatta Imports (District Heights/Capitol Heights, MD: fresh, dry, frozen African foods), Aadji & Manten International (DMV wholesale importer, own brand Naakai Foods), a Cameroon-focused produce wholesaler in Jessup, MD | Possible competitors or wholesale customers. The Washington DC/MD/VA area has a large Ghanaian community. |
 | Ghana exporters already shipping to NY/NJ | Richarry Imports & Exports (Accra → Newark), Heritage Fresh Foods (Accra → a Bronx consignee), per Panjiva/ImportGenius | Shows the Accra → Port Newark lane is active. These could be benchmarks or partners. |
 | Wholesale brand on a marketplace | Ghana Raw on Faire | Branded, compliant labels are what get retail shelf space. |
 
@@ -78,6 +79,19 @@ FDA's Ghana import-alert page lists alerts that can mean **Detention Without Phy
 - **AGOA**: reauthorized in Feb 2026 **only through Dec 31, 2026** (about 10 days from now). Ghana is eligible. Whether goods keep duty-free treatment in 2027 depends on Congress.
 - The 2025 universal ("reciprocal") tariff covered Ghana. Current rates must be confirmed per HTS code with the broker.
 
+### East Coast scope: ports and state rules
+- **Likely ports for Ghana cargo:** Port of NY/NJ (Newark/Elizabeth), Baltimore, Philadelphia, Norfolk (Virginia), Savannah, Charleston, Boston, Miami/Jacksonville. Carriers that serve Tema include Maersk, MSC, and CMA CGM. Freight sites quote roughly **18–28 days** of ocean transit, but these come from rate-marketing pages. Confirm with live carrier schedules.
+- **Federal rules (FDA, USDA, CBP) are the same at every port.** State rules differ for **storing, repacking, and selling** food.
+- **Each state where we warehouse, repack, or sell needs its own licensing check.** For example:
+  - New York: Ag & Markets Article 28-D / 20-C / 19 (details below)
+  - New Jersey: Dept. of Health food & cosmetic registration for wholesale food
+  - Maryland: Dept. of Health food processor/distributor license
+  - Georgia: Dept. of Agriculture food sales/manufacturing license
+  - Pennsylvania, Virginia, Massachusetts, the Carolinas, Florida: similar Agriculture or Health department licenses
+  (These are leads to confirm, not verified requirements.)
+- **Sales tax:** each state taxes groceries and snacks differently. Shipping to buyers in several states may create tax obligations there.
+- **Big Ghanaian-diaspora markets on the East Coast:** NYC (Bronx), New Jersey (Newark, Paterson), DC/Maryland/Virginia, Philadelphia, Atlanta, Worcester/Boston area. (General knowledge; confirm with census data before using as marketing facts.)
+
 ### New York State and City
 - **NYS Agriculture & Markets**:
   - **Article 28-D** license: warehouse that stores or distributes packaged food.
@@ -106,6 +120,13 @@ Extra fee categories: Production (land maintenance and packaging), Logistics (wa
 No pricing yet for cassava, coconuts, plantains, or any Line B products.
 
 ## Sources
+- Wilatta Imports: https://producemarketguide.com/company/576627/wilatta-imports-llc
+- Aadji & Manten International: https://visitmontgomery.com/directory/aadji-manten-international/
+- Food Co Directory, MD African & Caribbean distributors: https://www.foodcodirectory.com/2022/04/md-african-caribbean-food.html
+- Cogoport, Tema → New York rates: https://www.cogoport.com/rates/tema-sp-to-new-york-sp
+- Maersk, Ghana export: https://www.maersk.com/local-information/africa/ghana/export
+- Port of Baltimore direct ocean services: https://mpa.maryland.gov/Documents/BaltimoreOceanCarrierTradeLaneDirectService.pdf
+- WC Shipping, US ↔ Ghana transit estimates: https://www.wcshipping.com/blog/how-long-to-ship-a-car-from-usa-to-ghana-realistic-timeline
 - Food Co Directory, NY African & Caribbean distributors: https://www.foodcodirectory.com/2022/04/ny-caribbean-african-food.html?m=1
 - REKKI, NYC African wholesalers: https://rekki.com/food-wholesalers/us/new-york/african?page=2
 - Tridge, Ghana packaged-food suppliers: https://dir.tridge.com/suppliers/category-country/other-packaged-foods-ghana

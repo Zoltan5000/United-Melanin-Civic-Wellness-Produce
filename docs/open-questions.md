@@ -26,13 +26,16 @@ _Updated 2026-12-21. Answer inline under each question, or tell Claude and it wi
 17. Dollar amounts (or ranges) for Production, Logistics/warehousing, and Shipping & Customs fees? Who pays duties?
 18. Should estimates be shown as a range ("est. $X–$Y") with a "non-binding estimate" disclaimer? (Recommended.) ⚠️
 19. $99 consultation fee: refundable? Credited toward an order? What does "negotiable" mean in practice? Paid online before booking? ⚠️
-20. Minimum order size? Who is the buyer: households, stores, restaurants, churches/community groups?
+20. Minimum order size? Does it differ by state or by distance from the hub? Who is the buyer: households, stores, restaurants, churches/community groups?
 
 ## Logistics
-21. Port of entry: Port Newark/Elizabeth, or another? Which Ghana port: Tema or Takoradi?
+21. Port of entry: Newark/Elizabeth, Baltimore, Savannah, or another? Which Ghana port: Tema or Takoradi?
+21a. Which East Coast states do we serve at launch: all of them from Maine to Florida, or a starting set (e.g., NY, NJ, DC/MD/VA, PA, GA)? Each state where we store, repack, or sell may need its own license. ⚠️
+21b. One warehouse/hub (e.g., NJ or MD) shipping to all states, or several hubs?
 22. Full containers only, or consolidated/LCL shipments? Air freight for anything?
-23. Who stores goods in NY/NJ, and is that warehouse licensed (NYS Article 28-D, or Article 19 if refrigerated)? ⚠️
-24. Last-mile delivery in NYC, or pickup only? Which boroughs?
+23. Who stores goods, in which state, and is that warehouse licensed for food storage there? (In NY: Article 28-D, or Article 19 if refrigerated.) ⚠️
+24. How do goods reach buyers: freight/truck delivery, parcel shipping, or pickup at the hub? Is local delivery offered anywhere (e.g., NYC boroughs)?
+24a. Will we collect sales tax in states where we ship to consumers? ⚠️
 25. Typical lead time from consultation to delivery? (Needed so the site doesn't over-promise.)
 
 ## Website features
