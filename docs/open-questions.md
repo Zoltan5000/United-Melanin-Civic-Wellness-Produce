@@ -2,6 +2,10 @@
 
 _Updated 2026-12-21. Answer inline under each question, or tell Claude and it will update this file. ⚠️ = affects legality/compliance._
 
+**Who this list is for:** the site is being built by a friend of the owner of United Melanations Civic Wellness Centers. These are questions to ask the **owner**. "We/us" means the owner's business.
+
+**What the owner promised the buyer:** "a website with logistical operations to begin pushing for both now and into next season harvest production logistics." The site should show buyers how ordering, packing and shipping work this season and next.
+
 ## Top priority (keep until answered)
 These three block the pineapple launch. Each one also appears in its own section below.
 
@@ -10,8 +14,9 @@ These three block the pineapple launch. Each one also appears in its own section
 3. ~~**Price drop at 10,000 (P2).**~~ **Answered 2026-12-21:** keep the tiers; the estimator shows it as a savings tip.
 
 ## Business and brand
-1. What is the exact business name for the site: "World Class International", "United Melanations Civic Wellness Centers", or "United Melanin Civic Wellness Produce"? Is it a registered entity (LLC/corp/nonprofit), and in which state? ⚠️
-2. Who is the third-party supplier (name, Ghana registration)? Can we name them on the site?
+1. **Brand structure.** Is **World Class International** the operating company that sells and ships, and **United Melanations Civic Wellness Centers** the incorporated parent or larger brand? What are the exact legal names, entity types (LLC, corporation, nonprofit), and states of registration? Which name goes on invoices, contracts and the site footer? ⚠️ (Spelling: use "Melanations", as in the source PDF.)
+1a. **Domain and email.** Does the business own a domain (for example unitedmelanations.org or .com)? If not, which name should the domain and email use? Recommended: role addresses such as quotes@ and info@ on the business domain, not a personal Gmail.
+2. ~~Who is the third-party supplier?~~ **Answered 2026-12-21:** there's no separate supplier. The owner works directly with the farms and is the middleman between farmer and buyer, and is on the ground in Ghana during packing. Still open: how many farms, where (near Cape Coast?), and can we name or photograph them?
 3. What is our role: (a) broker/consultant only, with the supplier or a separate importer handling import and sale; (b) the importer of record who resells; or (c) a referral/marketing site? This decides which licenses we need. ⚠️
 4. Who is the **FSVP importer** and the **importer of record** for each shipment? ⚠️
 5. Do you have a licensed U.S. customs broker and a food-import attorney yet? ⚠️
@@ -75,6 +80,22 @@ A4. **Answered 2026-12-21:** use the spelling in the source PDF, "United Melanat
 24. How do goods reach buyers: freight/truck delivery, parcel shipping, or pickup at the hub? Is local delivery offered anywhere (e.g., NYC boroughs)?
 24a. Will we collect sales tax in states where we ship to consumers? ⚠️
 25. Typical lead time from consultation to delivery? (Needed so the site doesn't over-promise.)
+
+### Proposed route via Tortola, BVI and air freight (from the owner's email to a buyer)
+The owner described shipping by sea from Ghana to **Tortola, British Virgin Islands**, then flying packaged produce to NYC on commercial airlines (JetBlue or Delta), with "a certain amount of weight cleared" to fly. Details and sources are in `docs/research.md`. Questions:
+R1. **Why Tortola?** Is there a buyer, warehouse or partner there? Is there direct sailing from Tema to Tortola, or does it transship through another port (BVI's Port Purcell is small)?
+R2. **AGOA duty-free status may be lost.** AGOA goods generally must be "imported directly" into the U.S. They can pass through another country only if they stay under customs control there and don't enter its market. "Dispersing the produce" in BVI before flying it to the U.S. would likely break this, so U.S. duties would apply. ⚠️
+R3. **USDA still treats it as Ghana fruit.** Routing through BVI doesn't change the country of origin. If fresh pineapple from Ghana isn't USDA-approved, it can't enter via BVI either. BVI's own import rules and a re-export plant certificate may also apply. ⚠️
+R4. **Air freight, not passenger luggage.** "Getting weight cleared to fly with the produce" must mean booking **air cargo** through a freight forwarder, with a formal customs entry, FDA prior notice and USDA inspection. Commercial produce carried as passenger baggage is not allowed and risks seizure and penalties. Which is meant? ⚠️
+R5. **Airlines.** Delta Cargo is an established air-cargo carrier. JetBlue's cargo program is limited to certain U.S. routes. Neither appears to offer cargo from Tortola itself (mostly small regional aircraft). Is the plan to fly from San Juan, St. Thomas or another hub?
+R6. **Cost.** Air freight costs several times more per kilo than ocean freight. Does the pricing ($0.85/$1.35 per pineapple) assume the direct sea route or the BVI-plus-air route?
+R7. Is BVI a separate market (selling there too), or only a stopover?
+
+### Seasons and availability
+S1. **Harvest calendar.** Which months does each product (pineapple first) harvest at the partner farms? When is "this season" and when is "next season"?
+S2. How many pineapples can the farms supply per harvest? (Needed to say "limited supply" honestly and to plan 10,000-unit orders.)
+S3. When must a buyer order to make the next shipment, and to reserve next season's harvest? Is a deposit required to reserve?
+S4. What happens if a harvest falls short: partial delivery, refund, or moving to the next shipment?
 
 ## Website features
 26. Consultation booking: simple request form, or a calendar (Calendly, Cal.com)?

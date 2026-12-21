@@ -10,9 +10,10 @@ HOT = '<script type="module">const h=self.claude?.hot,$=i=>document.getElementBy
 NAV = [
     ("home", "index.html", "Home", ""),
     ("pineapple", "pineapple.html", "Pineapple", ""),
-    ("shelf", "shelf-stable.html", "Shelf-stable goods", ""),
+    ("shelf", "shelf-stable.html", "Shelf-stable", ""),
     ("jar", "canned-jarred.html", "Canned and jarred", "nav-sub"),
     ("fresh", "other-goods.html", "Fresh produce", ""),
+    ("logistics", "logistics.html", "Seasons and shipping", ""),
     ("fda", "fda-concerns.html", "Safety and FDA", ""),
     ("quote", "quote.html", "Request a quote", "nav-cta"),
 ]
@@ -53,7 +54,8 @@ FOOT = """</main>
   <div class="wrap">
     <div>
       <h4>World Class International</h4>
-      <p>Food from farms around Cape Coast, Ghana, for buyers on the U.S. East Coast. We work with a Ghana-based supplier who buys directly from farmers.</p>
+      <p>Food from farms around Cape Coast, Ghana, for buyers on the U.S. East Coast. We work directly with small farms in Ghana and oversee packing on the ground.</p>
+      <p class="fine">All orders depend on harvest availability. Supply each season is limited and filled first come, first served.</p>
       <p class="fine">Estimates on this site are not final prices or offers. Final pricing, shipping and customs costs are confirmed in writing after your consultation.</p>
     </div>
     <div>
@@ -63,6 +65,7 @@ FOOT = """</main>
         <li><a href="shelf-stable.html">Shelf-stable goods</a></li>
         <li><a href="canned-jarred.html">Canned and jarred</a></li>
         <li><a href="other-goods.html">Fresh produce</a></li>
+        <li><a href="logistics.html">Seasons and shipping</a></li>
       </ul>
     </div>
     <div>

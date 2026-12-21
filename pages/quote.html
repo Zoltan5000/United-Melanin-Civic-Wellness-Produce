@@ -104,6 +104,14 @@ js/quote.js
         </div>
 
         <div class="field">
+          <label for="harvest">Which harvest?</label>
+          <select id="harvest" name="harvest">
+            <option>This season (next available shipment)</option>
+            <option>Reserve from next season's harvest</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
           <label for="date">Needed by (optional)</label>
           <input id="date" name="date" type="text" placeholder="For example, May 2027">
         </div>
@@ -123,7 +131,7 @@ js/quote.js
         </div>
 
         <div class="field full">
-          <label class="check"><input type="checkbox" name="agree" id="agree" aria-describedby="agree-error"> I understand that website estimates are not final prices, and that the $99 consultation fee terms will be confirmed before I pay.</label>
+          <label class="check"><input type="checkbox" name="agree" id="agree" aria-describedby="agree-error"> I understand that website estimates are not final prices, that every order depends on harvest availability, and that the $99 consultation fee terms will be confirmed before I pay.</label>
           <p class="error" id="agree-error" hidden></p>
         </div>
       </div>

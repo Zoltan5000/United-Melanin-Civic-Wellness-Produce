@@ -7,7 +7,7 @@
 
   // Prefill from the pineapple estimator link
   var params = new URLSearchParams(location.search);
-  ["product", "qty", "size", "state", "buyer"].forEach(function (k) {
+  ["product", "qty", "size", "state", "buyer", "harvest"].forEach(function (k) {
     var v = params.get(k);
     var el = form.elements[k];
     if (v && el) el.value = v;
@@ -73,6 +73,7 @@
       "Quantity: " + fieldValue(form.elements.qty) + " " + fieldValue(form.elements.unit),
       "Size grade: " + (fieldValue(form.elements.size) || "-"),
       "Deliver to: " + (fieldValue(form.elements.city) ? fieldValue(form.elements.city) + ", " : "") + fieldValue(form.elements.state),
+      "Harvest: " + fieldValue(form.elements.harvest),
       "Needed by: " + (fieldValue(form.elements.date) || "-"),
       "Consultation: " + fieldValue(form.elements.contact),
       "Notes: " + (fieldValue(form.elements.notes) || "-")

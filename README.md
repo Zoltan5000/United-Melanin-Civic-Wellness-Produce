@@ -17,6 +17,7 @@ A static site with no framework. Open `index.html` in a browser to view it.
 | Shelf-stable goods | `shelf-stable.html` |
 | Canned and jarred (under shelf-stable) | `canned-jarred.html` |
 | Fresh produce (other goods) | `other-goods.html` |
+| Seasons and shipping | `logistics.html` |
 | Safety and FDA concerns | `fda-concerns.html` |
 | Request a quote | `quote.html` |
 

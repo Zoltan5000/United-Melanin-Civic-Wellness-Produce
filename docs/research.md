@@ -114,6 +114,19 @@ FDA's Ghana import-alert page lists alerts that can mean **Detention Without Phy
 - Privacy policy (we collect names, phones, emails), terms of service, accessibility (ADA/WCAG), and secure payment through a processor (Stripe/Square). Don't store card data.
 - If marketing to the "NON-GMO African American Networks," make sure no claim implies health benefits (that turns food into drug claims under FDA rules).
 
+## 3b. Proposed route: Ghana → Tortola (BVI) → air freight to NYC
+
+From the owner's email to a buyer: ship by sea from Ghana to Tortola, British Virgin Islands, "disperse the produce properly to other areas", then fly packaged produce to NYC on commercial airlines (JetBlue or Delta), with "a certain amount of weight cleared".
+
+**Concerns to resolve before the site describes this route:**
+- **AGOA direct-shipment rule.** AGOA rules of origin require goods to be imported directly from the beneficiary country into the U.S. (agoa.info summary listing 19 CFR 10.178a). Similar programs (GSP 19 CFR 10.175, ATPA 10.204) allow passing through another country only if goods stay under that country's customs control, don't enter its commerce, and aren't worked on there. Breaking bulk and "dispersing" in BVI likely breaks this, so normal U.S. duties would apply. *Confirm the exact 19 CFR 10.178a text with a broker.*
+- **Country of origin stays Ghana** for USDA purposes. Fresh fruit admissibility is set by origin, so a BVI stop doesn't get around USDA approval. Re-export plant certificates (the BVI equivalent of PPQ 579) and BVI's own import rules may apply.
+- **Passenger baggage is not a commercial channel.** CBP requires declaring all agricultural items in baggage, and APHIS restricts most fresh fruit even from the nearby U.S. Virgin Islands. Commercial produce must move as **air cargo** with a formal entry, FDA prior notice and USDA inspection.
+- **Airlines.** JetBlue's cargo program (with Aeronex) books on JetBlue-operated flights at hubs like JFK, BOS, LAX and MCO. Tortola is served mainly by small regional carriers (for example, Tradewind interlines with JetBlue for passengers). Air cargo would most likely leave from San Juan, St. Thomas or Miami, not Tortola.
+- **Cost.** Air freight costs far more per kilo than ocean freight, which matters when competing with Costa Rican pineapple.
+
+The site currently describes only the direct sea route to an East Coast port. It will stay that way until the route is decided.
+
 ## 4. Pricing data from the PDF
 
 | Pineapple quantity | Price |
@@ -127,6 +140,17 @@ Extra fee categories: Production (land maintenance and packaging), Logistics (wa
 No pricing yet for cassava, coconuts, plantains, or any Line B products.
 
 ## Sources
+- AGOA rules of origin summary: https://agoa.info/about-agoa/rules-of-origin.html
+- CBP AGOA implementation instructions: https://cbp.gov/sites/default/files/documents/TBT-01-008%20AGOA%20Implementation%20Instructions.pdf
+- eCFR 19 CFR Part 10, Subpart D: https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-D
+- 19 CFR 10.204 (ATPA "imported directly" definition, comparable wording): https://www.law.cornell.edu/cfr/text/19/10.204
+- APHIS, plant export certificates (re-export PPQ 579): https://www.aphis.usda.gov/plant-export/certification
+- APHIS, transit permits: https://www.aphis.usda.gov/plant-imports/transit-permits-plants-plant-products
+- CBP, bringing agricultural products into the U.S.: https://cbp.gov/travel/clearing-cbp/bringing-agricultural-products-united-states
+- APHIS, travel from Puerto Rico and USVI: https://direct.aphis.usda.gov/fr/node/2216
+- JetBlue cargo: https://www.jetblue.com/help/cargo
+- Cargo Facts, JetBlue cargo network: https://cargofacts.com/allposts/carriers/jetblue-expands-cargo-network/
+- Airways, JetBlue–Tradewind interline: https://airwaysmag.com/new-post/jetblue-tradewind-interline-partnership
 - ICC, Using Incoterms to manage tariff risks (2025): https://iccwbo.org/wp-content/uploads/sites/3/2025/04/2025.04_Using_Incoterms_to-Manage_Tariff_Risks.pdf
 - Sheppard Mullin, allocation of tariff payments: https://www.sheppard.com/insights/blogs/understanding-the-allocation-of-tariff-payments
 - Foley, tariffs and your contracts (importer of record): https://www.foley.com/insights/publications/2025/08/tariffs-and-your-contracts-importer-of-record/

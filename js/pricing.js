@@ -1,4 +1,4 @@
-// Pricing configuration. Edit this file when the supplier confirms numbers.
+// Pricing configuration. Edit this file when the owner confirms numbers with the farms.
 // A value of null means "not confirmed yet": the site shows "Set at consultation".
 // Source: "Financial Details & Structure" PDF (Dec 2026).
 window.PRICING = {
