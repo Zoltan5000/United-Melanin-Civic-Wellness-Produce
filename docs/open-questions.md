@@ -5,7 +5,7 @@ _Updated 2026-12-21. Answer inline under each question, or tell Claude and it wi
 ## Top priority (keep until answered)
 These three block the pineapple launch. Each one also appears in its own section below.
 
-1. **Quote form destination (W2).** The quote form doesn't send anywhere yet. It checks the answers and shows a summary. Where should requests go: an email address, a form service (Formspree, Netlify Forms, Google Forms), or a CRM?
+1. **Quote form destination (W2).** **Decided 2026-12-21: Formspree (free, 50 requests/month) sending to the owner's email.** Waiting on: the owner signs up at formspree.io and sends the form ID. Switching to Web3Forms (250/month free) later is a one-line change.
 2. **USDA approval for fresh pineapple from Ghana (P1).** Still unconfirmed. The USDA ACIR database is blocked from this work session, so a customs broker needs to check. If it isn't approved, fresh pineapple can't be imported at all. ⚠️
 3. ~~**Price drop at 10,000 (P2).**~~ **Answered 2026-12-21:** keep the tiers; the estimator shows it as a savings tip.
 
@@ -89,6 +89,8 @@ W2. The quote form isn't connected yet. Which email should requests go to, or sh
 W3. Can we use real photos of the farms, fruit, and packed goods? (The draft has no photos yet.)
 W4. Should the "$99 consultation" be paid online when booking, or after you call them?
 W5. Do you have prices for any non-pineapple product yet? Those pages currently say "At consultation".
+
+W6. The privacy policy must say that quote requests (name, email, phone, location) are stored by Formspree and emailed to us, plus how long we keep them and who sees them. ⚠️
 
 ## Legal pages we will need (to be drafted, then reviewed by a lawyer)
 31. Terms of Service, Privacy Policy, consultation fee/refund policy, estimate disclaimer, accessibility statement. Do you have a lawyer who will review them? ⚠️
