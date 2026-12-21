@@ -159,4 +159,4 @@ W7. **Removed from the site for now (2026-12-21 simplification):** detailed FDA 
 W6. The privacy policy must say that quote requests (name, email, phone, location) are stored by Formspree and emailed to us, plus how long we keep them and who sees them. ⚠️
 
 ## Legal pages we will need (to be drafted, then reviewed by a lawyer)
-31. Terms of Service, Privacy Policy, consultation fee/refund policy, estimate disclaimer, accessibility statement. Do you have a lawyer who will review them? ⚠️
+31. **Drafted 2026-12-21:** `terms.html` and `privacy.html` (linked in the footer and on the quote form). To fill in before going public: legal company name and state of registration; governing-law state; quotes email; refund terms for the $99 fee. Then a lawyer reviews both. Still to do: Terms of Service, Privacy Policy, consultation fee/refund policy, estimate disclaimer, accessibility statement. Do you have a lawyer who will review them? ⚠️

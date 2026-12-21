@@ -37,3 +37,4 @@ _The full list is in `open-questions.md`. Round 1 answers (first buyer, main pro
 13. **Tariffs.** If U.S. tariffs change while a shipment is at sea, who pays the difference?
 14. **Short harvest.** Partial delivery, refund, or a spot on the next shipment?
 15. **Team.** Who files the customs paperwork? Do you have a customs broker, freight forwarder and lawyer?
+16. **Terms and privacy pages** (drafted; fill in before the site goes public): the company's legal name and the state it's registered in, which state's law applies, and the $99 refund terms (question 12). Then have a lawyer review both pages.

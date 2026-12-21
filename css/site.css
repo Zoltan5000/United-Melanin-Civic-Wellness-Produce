@@ -387,3 +387,8 @@ main li { margin-bottom: .35rem; }
 .footer-logo { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; border-top: 1px solid rgba(255,255,255,.15); padding-top: 1.5rem; }
 .footer-logo img { width: 120px; height: auto; opacity: .7; }
 .footer-logo p { margin: 0; }
+
+/* Legal pages */
+.legal h2 { font-size: 1.25rem; margin-top: 2rem; }
+.legal h2:first-child { margin-top: 0; }
+.legal p, .legal ul { max-width: var(--measure); }
