@@ -5,6 +5,8 @@ Each page file starts with three lines: title, description, nav key; then '---',
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+HOT = '<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener(\'DOMContentLoaded\',r)).then(()=>document.querySelectorAll(\'input,textarea,select\').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test([\'\',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,\'\'].join().replace(/[A-Z]+/g,c=>\' \'+c)))was[e.id]=v(e)}));let n=0;for(const x of[\'keydown\',\'pointerdown\'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener(\'input\',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of[\'input\',\'change\'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>'
+
 NAV = [
     ("home", "index.html", "Home", ""),
     ("pineapple", "pineapple.html", "Pineapple", ""),
@@ -22,6 +24,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | World Class International</title>
 <meta name="description" content="{desc}">
+<meta name="claude:search" content="A draft website for World Class International, a business that helps East Coast buyers order pineapples and Ghanaian pantry goods from farms around Cape Coast, Ghana. Visitors read product and food-safety information, estimate a pineapple order with a tiered price bar and cost breakdown, and request a consultation. White and royal blue with warm brown accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
@@ -75,6 +78,7 @@ FOOT = """</main>
 </footer>
 <script src="js/site.js"></script>
 {scripts}
+{hot}
 </body>
 </html>
 """
@@ -92,6 +96,7 @@ for src in sorted((ROOT / "pages").glob("*.html")):
     meta, body = text.split("\n---\n", 1)
     title, desc, key, *rest = meta.strip().split("\n")
     scripts = "\n".join(f'<script src="{s.strip()}"></script>' for s in (rest[0].split(",") if rest else []) if s.strip())
-    html = HEAD.format(title=title, desc=desc, nav=nav_html(key)) + body + FOOT.format(scripts=scripts)
+    hot = HOT if "<input" in body else ""
+    html = HEAD.format(title=title, desc=desc, nav=nav_html(key)) + body + FOOT.format(scripts=scripts, hot=hot)
     (ROOT / src.name).write_text(html)
     print("built", src.name)

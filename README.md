@@ -24,3 +24,5 @@ A static site with no framework. Open `index.html` in a browser to view it.
 **Changing prices:** edit `js/pricing.js`. A fee set to `null` shows as "Set at consultation".
 
 The quote form isn't connected to email yet (see `docs/open-questions.md`, W2).
+
+**Preview link (private, owner only):** https://claude.ai/artifact/1HNdbwyUW9jtJUnoHaRYTa. This is not a public website yet.
