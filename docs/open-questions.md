@@ -28,6 +28,15 @@ _Updated 2026-12-21. Answer inline under each question, or tell Claude and it wi
 19. $99 consultation fee: refundable? Credited toward an order? What does "negotiable" mean in practice? Paid online before booking? ⚠️
 20. Minimum order size? Does it differ by state or by distance from the hub? Who is the buyer: households, stores, restaurants, churches/community groups?
 
+### Pineapple (focus product)
+P1. **Ghana pineapple USDA status.** Is fresh pineapple from Ghana listed as approved in USDA's ACIR database (acir.aphis.usda.gov)? I couldn't reach the site from this session. A customs broker can check in minutes. If it's not approved, fresh pineapple can't be imported. ⚠️
+P2. **Price cliff.** With the current tiers, 10,000 pineapples ($8,500) cost less in total than about 6,300 to 9,999 ($8,500 to $13,499). Is that intended? Options: keep it, use marginal pricing, or add a middle tier. The estimator currently shows buyers a note about it.
+P3. What's the per-pound/kilo rate for orders under 2,500, and roughly how much does a small, medium, or large pineapple weigh?
+P4. Variety (MD2, Smooth Cayenne, Sugarloaf)? Harvest seasons and how many fruits are available per harvest?
+P5. Is the price per unit FOB Ghana (buyer pays shipping from there), or delivered? This changes what the estimator adds on.
+P6. Which port in Ghana, which U.S. port, and who books the refrigerated containers?
+P7. Is there a minimum order to fill a refrigerated container (roughly 4,000 to 5,000 pineapples per 40-ft container, depending on size)?
+
 ## Logistics
 21. Port of entry: Newark/Elizabeth, Baltimore, Savannah, or another? Which Ghana port: Tema or Takoradi?
 21a. Which East Coast states do we serve at launch: all of them from Maine to Florida, or a starting set (e.g., NY, NJ, DC/MD/VA, PA, GA)? Each state where we store, repack, or sell may need its own license. ⚠️
@@ -44,6 +53,13 @@ _Updated 2026-12-21. Answer inline under each question, or tell Claude and it wi
 28. Where should form submissions go (email address, Google Sheet, CRM)?
 29. Languages besides English (Twi, French)?
 30. Where should the site be hosted (GitHub Pages, Netlify, etc.)? Is the repo public or private?
+
+## Website (first draft built 2026-12-21)
+W1. The draft uses the name "World Class International / United Melanations Civic Wellness Centers" from the PDF. Is that right?
+W2. The quote form isn't connected yet. Which email should requests go to, or should we use a form service (Formspree, Netlify Forms, Google Forms)?
+W3. Can we use real photos of the farms, fruit, and packed goods? (The draft has no photos yet.)
+W4. Should the "$99 consultation" be paid online when booking, or after you call them?
+W5. Do you have prices for any non-pineapple product yet? Those pages currently say "At consultation".
 
 ## Legal pages we will need (to be drafted, then reviewed by a lawyer)
 31. Terms of Service, Privacy Policy, consultation fee/refund policy, estimate disclaimer, accessibility statement. Do you have a lawyer who will review them? ⚠️

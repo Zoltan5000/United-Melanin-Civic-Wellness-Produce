@@ -76,7 +76,7 @@ FDA's Ghana import-alert page lists alerts that can mean **Detention Without Phy
 - **"Non-GMO"**: no federal certification, but FDA/FTC rules on false or misleading claims apply. Third-party verification (for example, the Non-GMO Project) or careful wording is safer.
 
 ### Trade and tariffs
-- **AGOA**: reauthorized in Feb 2026 **only through Dec 31, 2026** (about 10 days from now). Ghana is eligible. Whether goods keep duty-free treatment in 2027 depends on Congress.
+- **AGOA**: *Corrected 2026-12-21.* The Feb 2026 one-year renewal (through Dec 31, 2026) was followed by a **two-year extension through Dec 31, 2028**. The Senate passed it 90–6 on Aug 8, 2026, and the House 370–48 in early Sept 2026, in the Continuing Appropriations and Extensions Act, 2027, signed Sept 2, 2026. Ghana remains eligible. Still to confirm: the public law number on congress.gov, and whether other tariffs apply on top of AGOA.
 - The 2025 universal ("reciprocal") tariff covered Ghana. Current rates must be confirmed per HTS code with the broker.
 
 ### East Coast scope: ports and state rules
@@ -120,6 +120,10 @@ Extra fee categories: Production (land maintenance and packaging), Logistics (wa
 No pricing yet for cassava, coconuts, plantains, or any Line B products.
 
 ## Sources
+- PPAI, Congress passes 2-year AGOA renewal: https://www.ppai.org/media-hub/house-passes-2-year-agoa-renewal/
+- Ecofin Agency, AGOA through 2028: https://www.ecofinagency.com/news-industry/0309-58602-us-congress-extends-agoa-through-2028-awaiting-trump-s-signature
+- CRS, AGOA overview: https://www.congress.gov/crs-product/IF10149
+- Federal Register, Indonesia pineapple authorization (example of the approval process): https://www.federalregister.gov/documents/2025/05/29/2025-09657/notice-of-decision-to-authorize-the-importation-of-fresh-pineapple-ananas-comosus-fruit-from
 - Wilatta Imports: https://producemarketguide.com/company/576627/wilatta-imports-llc
 - Aadji & Manten International: https://visitmontgomery.com/directory/aadji-manten-international/
 - Food Co Directory, MD African & Caribbean distributors: https://www.foodcodirectory.com/2022/04/md-african-caribbean-food.html

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a quote | World Class International</title>
+<meta name="description" content="Tell us what you need and book a consultation by phone, video or in person.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="stripe" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="draft"><div class="wrap"><p><strong>Draft site.</strong> Prices, product availability and certifications are still being confirmed. Nothing here is a final offer.</p></div></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><strong>World Class International</strong><span>United Melanations Civic Wellness Centers</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pineapple.html">Pineapple</a></li>
+        <li><a href="shelf-stable.html">Shelf-stable goods</a></li>
+        <li class="nav-sub"><a href="canned-jarred.html">Canned and jarred</a></li>
+        <li><a href="other-goods.html">Fresh produce</a></li>
+        <li><a href="fda-concerns.html">Safety and FDA</a></li>
+        <li class="nav-cta"><a href="quote.html" aria-current="page">Request a quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="page-head tone-pine">
+  <div class="wrap">
+    <span class="tone" aria-hidden="true"></span>
+    <h1>Request a quote</h1>
+    <p class="lead">Tell us what you need. We'll contact you to schedule a consultation by phone, video or in person. The consultation fee is $99 and is negotiable. After it, you get a written quote with weight, price, shipping, customs and delivery costs.</p>
+  </div>
+</div>
+
+<section class="tint">
+  <div class="wrap">
+    <form class="panel" id="quote-form" novalidate>
+      <div class="form-grid">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
+          <p class="error" id="name-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="business">Business or group name (optional)</label>
+          <input id="business" name="business" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+          <p class="error" id="email-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-error">
+          <p class="error" id="phone-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="buyer">Who is buying?</label>
+          <select id="buyer" name="buyer" aria-describedby="buyer-error">
+            <option value="">Choose one</option>
+            <option>Household or family</option>
+            <option>Grocery store or market</option>
+            <option>Restaurant or caterer</option>
+            <option>Church, nonprofit or community group</option>
+            <option>Distributor or wholesaler</option>
+          </select>
+          <p class="error" id="buyer-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="product">Product</label>
+          <select id="product" name="product" aria-describedby="product-error">
+            <option value="">Choose one</option>
+            <option>Pineapple</option>
+            <option>Fresh produce</option>
+            <option>Shelf-stable goods</option>
+            <option>Canned and jarred goods</option>
+            <option>Several products</option>
+          </select>
+          <p class="error" id="product-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="qty">Quantity</label>
+          <input id="qty" name="qty" type="number" min="1" inputmode="numeric" aria-describedby="qty-error">
+          <p class="error" id="qty-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="unit">Unit</label>
+          <select id="unit" name="unit">
+            <option>units (whole fruit, jars, bags)</option>
+            <option>pounds</option>
+            <option>kilos</option>
+            <option>cases</option>
+          </select>
+        </div>
+
+        <fieldset class="field full">
+          <legend>Size (for fresh produce)</legend>
+          <div class="choice">
+            <label><input type="radio" name="size" value="Small"> Small</label>
+            <label><input type="radio" name="size" value="Medium"> Medium</label>
+            <label><input type="radio" name="size" value="Large"> Large</label>
+            <label><input type="radio" name="size" value="Not sure"> Not sure</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="city">City (optional)</label>
+          <input id="city" name="city" type="text" autocomplete="address-level2">
+        </div>
+        <div class="field">
+          <label for="state">State</label>
+          <select id="state" name="state" aria-describedby="state-error">
+            <option value="">Choose a state</option>
+            <option>Maine</option><option>New Hampshire</option><option>Massachusetts</option>
+            <option>Rhode Island</option><option>Connecticut</option><option>New York</option>
+            <option>New Jersey</option><option>Pennsylvania</option><option>Delaware</option>
+            <option>Maryland</option><option>Washington, DC</option><option>Virginia</option>
+            <option>North Carolina</option><option>South Carolina</option><option>Georgia</option>
+            <option>Florida</option>
+          </select>
+          <p class="error" id="state-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="date">Needed by (optional)</label>
+          <input id="date" name="date" type="text" placeholder="For example, May 2027">
+        </div>
+        <fieldset class="field">
+          <legend>Consultation by</legend>
+          <div class="choice" aria-describedby="contact-error">
+            <label><input type="radio" name="contact" value="Phone"> Phone</label>
+            <label><input type="radio" name="contact" value="Video"> Video</label>
+            <label><input type="radio" name="contact" value="In person"> In person</label>
+          </div>
+          <p class="error" id="contact-error" hidden></p>
+        </fieldset>
+
+        <div class="field full">
+          <label for="notes">Anything else we should know? (optional)</label>
+          <textarea id="notes" name="notes"></textarea>
+        </div>
+
+        <div class="field full">
+          <label class="check"><input type="checkbox" name="agree" id="agree" aria-describedby="agree-error"> I understand that website estimates are not final prices, and that the $99 consultation fee terms will be confirmed before I pay.</label>
+          <p class="error" id="agree-error" hidden></p>
+        </div>
+      </div>
+      <div class="actions"><button class="btn" type="submit">Send request</button></div>
+    </form>
+
+    <div class="confirm" id="confirm" tabindex="-1" hidden>
+      <h2>Check your request</h2>
+      <p>Online sending isn't set up yet on this draft site. Here is your request as we'd receive it.</p>
+      <pre id="confirm-text"></pre>
+      <div class="actions"><button class="btn ghost" type="button" id="edit-request">Edit request</button></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h4>World Class International</h4>
+      <p>Food from farms around Cape Coast, Ghana, for buyers on the U.S. East Coast. We work with a Ghana-based supplier who buys directly from farmers.</p>
+      <p class="fine">Estimates on this site are not final prices or offers. Final pricing, shipping and customs costs are confirmed in writing after your consultation.</p>
+    </div>
+    <div>
+      <h4>Products</h4>
+      <ul>
+        <li><a href="pineapple.html">Pineapple</a></li>
+        <li><a href="shelf-stable.html">Shelf-stable goods</a></li>
+        <li><a href="canned-jarred.html">Canned and jarred</a></li>
+        <li><a href="other-goods.html">Fresh produce</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="quote.html">Request a quote</a></li>
+        <li><a href="fda-concerns.html">Safety and FDA</a></li>
+        <li>Terms of service (coming soon)</li>
+        <li>Privacy policy (coming soon)</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/quote.js"></script>
+</body>
+</html>

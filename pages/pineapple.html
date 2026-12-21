@@ -1,0 +1,167 @@
+Pineapple estimate
+See volume pricing for Ghanaian pineapples, estimate your order, and see every cost that goes into delivery to the U.S. East Coast.
+pineapple
+js/pricing.js, js/estimator.js
+---
+<div class="page-head tone-pine">
+  <div class="wrap">
+    <span class="tone" aria-hidden="true"></span>
+    <h1>Pineapple</h1>
+    <p class="lead">Fresh pineapples from farms around Cape Coast, Ghana. The more you order, the less each one costs. Enter a quantity to see where your order falls and what goes into the final price.</p>
+  </div>
+</div>
+
+<section class="tint" aria-labelledby="est-h">
+  <div class="wrap">
+    <h2 id="est-h">Estimate your order</h2>
+
+    <div class="tiers" aria-hidden="true">
+      <div class="track">
+        <div class="zone t-weight"><b>By weight</b>under 2,500</div>
+        <div class="zone t-mid"><b>$1.35 each</b>2,500 to 9,999</div>
+        <div class="zone t-bulk"><b>$0.85 each</b>10,000 or more</div>
+        <div class="marker" id="marker" data-label=""></div>
+      </div>
+      <div class="scale"><span>0</span><span>2,500</span><span>10,000</span></div>
+    </div>
+
+    <div class="estimator">
+      <form class="panel" id="estimate-form" novalidate>
+        <div class="field">
+          <label for="qty">How many pineapples?</label>
+          <input id="qty" name="qty" type="number" inputmode="numeric" min="1" step="1" value="5000" aria-describedby="qty-hint qty-error">
+          <p class="hint" id="qty-hint">Count of whole fruit.</p>
+          <p class="error" id="qty-error" hidden>Enter a whole number of 1 or more.</p>
+        </div>
+        <fieldset class="field">
+          <legend>Fruit size</legend>
+          <div class="choice">
+            <label><input type="radio" name="size" value="Small"> Small</label>
+            <label><input type="radio" name="size" value="Medium" checked> Medium</label>
+            <label><input type="radio" name="size" value="Large"> Large</label>
+          </div>
+          <p class="hint">Size affects weight and shipping. Exact sizes are confirmed at your consultation.</p>
+        </fieldset>
+        <div class="field">
+          <label for="state">Deliver to</label>
+          <select id="state" name="state">
+            <option value="">Choose a state</option>
+            <option>Maine</option><option>New Hampshire</option><option>Massachusetts</option>
+            <option>Rhode Island</option><option>Connecticut</option><option selected>New York</option>
+            <option>New Jersey</option><option>Pennsylvania</option><option>Delaware</option>
+            <option>Maryland</option><option>Washington, DC</option><option>Virginia</option>
+            <option>North Carolina</option><option>South Carolina</option><option>Georgia</option>
+            <option>Florida</option>
+          </select>
+        </div>
+      </form>
+
+      <div class="panel" aria-live="polite">
+        <p class="fine" id="out-tier"></p>
+        <p class="callout-price" id="out-price"></p>
+        <p id="out-price-note"></p>
+        <p class="note warn" id="out-nudge" hidden></p>
+        <div class="table-wrap">
+          <table class="ledger">
+            <caption>Cost breakdown</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col" class="num">Amount</th></tr></thead>
+            <tbody id="ledger-body"></tbody>
+          </table>
+        </div>
+        <p class="fine">This is an estimate, not a final price. Fees marked "Set at consultation" depend on your order's weight, shipping dates and destination.</p>
+        <div class="actions"><a class="btn" id="to-quote" href="quote.html?product=Pineapple">Request a consultation for this order</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="fees-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="fees-h">What each fee covers</h2>
+      <dl>
+        <dt><strong>Production</strong></dt>
+        <dd>Land maintenance on the farm and packing the fruit for export.</dd>
+        <dt><strong>Logistics</strong></dt>
+        <dd>Warehouse storage in Ghana before shipping, and in the U.S. after the container is unloaded.</dd>
+        <dt><strong>Shipping and customs</strong></dt>
+        <dd>Refrigerated ocean freight from Ghana to an East Coast port, the customs broker, and port and inspection fees.</dd>
+        <dt><strong>Import duties and tariffs</strong></dt>
+        <dd>Fresh pineapple from Ghana usually enters duty-free under AGOA, which runs through December 31, 2028. Other U.S. tariffs may still apply. A licensed customs broker confirms the rate for each shipment.</dd>
+        <dt><strong>Delivery to you</strong></dt>
+        <dd>Trucking from the port or warehouse to your location.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Volume pricing</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Order size</th><th scope="col" class="num">Price</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">10,000 or more</th><td class="num">$0.85 each</td></tr>
+            <tr><th scope="row">2,500 to 9,999</th><td class="num">$1.35 each</td></tr>
+            <tr><th scope="row">Under 2,500</th><td class="num">Per pound or kilo</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fine">Prices are for the fruit only, before the fees on the left. They may change by season.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tint" aria-labelledby="issues-h">
+  <div class="wrap">
+    <h2 id="issues-h">What we're confirming before pineapple orders open</h2>
+    <p>Fresh fruit has the most import rules of anything we sell. This is where each one stands.</p>
+    <ul class="issues">
+      <li>
+        <div><span class="chip pending">Confirming</span></div>
+        <div>
+          <h3>USDA approval for pineapple from Ghana</h3>
+          <p>The U.S. Department of Agriculture (APHIS) only allows fresh fruit from countries it has approved for that fruit. We are confirming Ghana's status for pineapple in the USDA import database. If it isn't approved, fresh pineapple can't be imported and we will tell you before taking any fee.</p>
+          <p class="who">Who checks: a licensed customs broker</p>
+        </div>
+      </li>
+      <li>
+        <div><span class="chip pending">Confirming</span></div>
+        <div>
+          <h3>Plant health certificate from Ghana</h3>
+          <p>Each shipment needs a phytosanitary certificate from Ghana's Plant Protection and Regulatory Services Directorate, and may need a USDA import permit. Fruit is inspected at the U.S. port.</p>
+          <p class="who">Who provides: the Ghana supplier</p>
+        </div>
+      </li>
+      <li>
+        <div><span class="chip pending">Confirming</span></div>
+        <div>
+          <h3>Pesticide residue testing</h3>
+          <p>The FDA has an import alert for pesticide residues on raw farm products. We are asking the supplier for lab results for each lot.</p>
+          <p class="who">Who provides: the Ghana supplier</p>
+        </div>
+      </li>
+      <li>
+        <div><span class="chip pending">Confirming</span></div>
+        <div>
+          <h3>Organic and non-GMO</h3>
+          <p>We won't call pineapples organic until the farms show USDA Organic certification and the importer is certified too. Non-GMO claims also need written proof from the supplier.</p>
+          <p class="who">Who provides: the Ghana supplier and farms</p>
+        </div>
+      </li>
+      <li>
+        <div><span class="chip pending">Confirming</span></div>
+        <div>
+          <h3>Refrigerated shipping and timing</h3>
+          <p>Pineapples need refrigerated containers for 3 to 4 weeks at sea, plus time at the port. We are confirming shipping lines, ports and how long fruit stays fresh after arrival.</p>
+          <p class="who">Who checks: a freight forwarder</p>
+        </div>
+      </li>
+      <li>
+        <div><span class="chip pending">Confirming</span></div>
+        <div>
+          <h3>Produce dealer license</h3>
+          <p>Buying and selling fresh fruit in wholesale amounts may require a USDA PACA license. We will get one before orders open if it applies.</p>
+          <p class="who">Who checks: a food-import attorney</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
