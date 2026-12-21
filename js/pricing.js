@@ -12,9 +12,9 @@ window.PRICING = {
     // Fee categories listed in the PDF. Amounts not given yet.
     fees: [
       { key: "production", name: "Production", detail: "Land maintenance and packaging", amount: null },
-      { key: "logistics", name: "Logistics", detail: "Warehouse storage before and after shipping", amount: null },
-      { key: "shipping", name: "Shipping and customs", detail: "Ghana to a U.S. East Coast port, customs entry and fees, port fees", amount: null },
-      { key: "duties", name: "Import duties and tariffs", detail: "Usually duty-free under AGOA (through Dec 31, 2028). Other tariffs may apply. Your written quote shows the rate used.", amount: null },
+      { key: "logistics", name: "Logistics", detail: "Storage before and after shipping", amount: null },
+      { key: "shipping", name: "Shipping and customs", detail: "Ocean freight, customs and port fees", amount: null },
+      { key: "duties", name: "Import duties and tariffs", detail: "Usually duty-free under AGOA. Your written quote shows the rate.", amount: null },
       { key: "delivery", name: "Delivery to you", detail: "Port or warehouse to your location", amount: null }
     ]
   }

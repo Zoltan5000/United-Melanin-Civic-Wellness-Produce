@@ -111,6 +111,7 @@ W3. Can we use real photos of the farms, fruit, and packed goods? (The draft has
 W4. Should the "$99 consultation" be paid online when booking, or after you call them?
 W5. Do you have prices for any non-pineapple product yet? Those pages currently say "At consultation".
 
+W7. **Removed from the site for now (2026-12-21 simplification):** detailed FDA categories, lab-test statistics, per-product "confirming" status, the fee-explanation list, the empty harvest calendar, and the "coming soon" Terms/Privacy links. Terms of service and a privacy policy still have to be written and linked **before launch**. ⚠️
 W6. The privacy policy must say that quote requests (name, email, phone, location) are stored by Formspree and emailed to us, plus how long we keep them and who sees them. ⚠️
 
 ## Legal pages we will need (to be drafted, then reviewed by a lawyer)

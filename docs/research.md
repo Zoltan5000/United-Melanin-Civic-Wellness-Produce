@@ -127,6 +127,27 @@ From the owner's email to a buyer: ship by sea from Ghana to Tortola, British Vi
 
 The site currently describes only the direct sea route to an East Coast port. It will stay that way until the route is decided.
 
+## 3c. Seasons and transit times (researched 2026-12-21)
+
+**Pineapple in Ghana**
+- Grown and harvested **year-round**. The site says the biggest harvests are "usually from about November to April".
+- Sources disagree on the peak:
+  - **November–April** (rain-fed peak): Export Ready Africa and others.
+  - **March–July** for export MD2, with the June–September rainy season a poor time for quality (World Bank).
+  - **February–August** for MD2 (trade table).
+  - **September–March** (one Central Region exporter).
+- Main varieties: **Sugarloaf, Smooth Cayenne, MD2**. The **Central Region** (where Cape Coast is) is the leading producer (University of Cape Coast thesis).
+- The owner's farms may differ. Question S1 asks for their actual months.
+
+**Cassava, plantain, coconut**
+- No reliable month-by-month calendar found. Southern Ghana has two rainy seasons (roughly April–October major, November–March minor), and cassava and plantain can be harvested over much of the year.
+- The site gives **no dates** for these.
+
+**Ocean transit, Tema → New York**
+- Aggregators range from **about 20 to 45 days** (CargoRouter ~20–26 days, Fluent Cargo ~45 days). Tema had severe congestion in August 2026, with about 7-day vessel waits (Kuehne+Nagel).
+- The site now says **"about 3 to 6 weeks"** (was "3 to 4 weeks") and **"plan on 2 to 3 months"** from order to delivery.
+- Confirm with Maersk or MSC reefer schedules.
+
 ## 4. Pricing data from the PDF
 
 | Pineapple quantity | Price |
@@ -140,6 +161,16 @@ Extra fee categories: Production (land maintenance and packaging), Logistics (wa
 No pricing yet for cassava, coconuts, plantains, or any Line B products.
 
 ## Sources
+- Export Ready Africa, Ghana pineapple season data: https://exportready.africa/market-intelligence/african-pineapple-export-market-ghana-benin-cote-divoire-season-data/
+- World Bank, Ghana pineapple study: https://documents1.worldbank.org/curated/en/788441468035966030/pdf/349970PAPER0GH0Pineapple0AFRwp93.pdf
+- Agriculture & Food Security, climate and pineapple production in Ghana: https://agricultureandfoodsecurity.biomedcentral.com/articles/10.1186/s40066-017-0104-x
+- University of Cape Coast thesis, pineapple cultivation: https://ir.ucc.edu.gh/xmlui/bitstream/handle/123456789/10357/MICHAEL%20AIDOO.pdf?sequence=3&isAllowed=y
+- FreshPlaza, MD2 pineapple from Ghana: https://www.freshplaza.com/north-america/article/9758213/new-md2-pineapple-from-ghana-launches-in-markets-globally/
+- Selina Wamucii, Ghana pineapples: https://www.selinawamucii.com/produce/fruits-and-vegetables/ghana-pineapples/
+- FAO, Ghana agro-ecological zones: https://www.fao.org/3/a0013e/a0013e06.htm
+- CargoRouter, Tema to New York: https://www.cargorouter.com/freight-shipping/Ghana/Tema/United-States/New-York/
+- Fluent Cargo, Ghana to U.S. routes: https://www.fluentcargo.com/routes/ghana/united-states
+- Kuehne+Nagel port updates, Aug 2026: https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-12-08-2026
 - AGOA rules of origin summary: https://agoa.info/about-agoa/rules-of-origin.html
 - CBP AGOA implementation instructions: https://cbp.gov/sites/default/files/documents/TBT-01-008%20AGOA%20Implementation%20Instructions.pdf
 - eCFR 19 CFR Part 10, Subpart D: https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-D

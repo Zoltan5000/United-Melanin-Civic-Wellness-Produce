@@ -14,7 +14,7 @@ NAV = [
     ("jar", "canned-jarred.html", "Canned and jarred", "nav-sub"),
     ("fresh", "other-goods.html", "Fresh produce", ""),
     ("logistics", "logistics.html", "Seasons and shipping", ""),
-    ("fda", "fda-concerns.html", "Safety and FDA", ""),
+    ("fda", "fda-concerns.html", "Food safety", ""),
     ("quote", "quote.html", "Request a quote", "nav-cta"),
 ]
 
@@ -54,9 +54,8 @@ FOOT = """</main>
   <div class="wrap">
     <div>
       <h4>World Class International</h4>
-      <p>Food from farms around Cape Coast, Ghana, for buyers on the U.S. East Coast. We work directly with small farms in Ghana and oversee packing on the ground.</p>
-      <p class="fine">All orders depend on harvest availability. Supply each season is limited and filled first come, first served.</p>
-      <p class="fine">Estimates on this site are not final prices or offers. Final pricing, shipping and customs costs are confirmed in writing after your consultation.</p>
+      <p>Food from small farms around Cape Coast, Ghana, for buyers on the U.S. East Coast.</p>
+      <p class="fine">Estimates are not final prices. Orders depend on harvest availability and are confirmed in writing.</p>
     </div>
     <div>
       <h4>Products</h4>
@@ -72,9 +71,7 @@ FOOT = """</main>
       <h4>Help</h4>
       <ul>
         <li><a href="quote.html">Request a quote</a></li>
-        <li><a href="fda-concerns.html">Safety and FDA</a></li>
-        <li>Terms of service (coming soon)</li>
-        <li>Privacy policy (coming soon)</li>
+        <li><a href="fda-concerns.html">Food safety</a></li>
       </ul>
     </div>
   </div>

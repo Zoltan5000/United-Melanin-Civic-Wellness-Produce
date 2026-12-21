@@ -99,11 +99,11 @@
       if (f.amount == null) out.ledger.appendChild(row(f.name, detail, "Set at consultation", true));
       else { subtotal = (subtotal || 0) + f.amount; out.ledger.appendChild(row(f.name, detail, money.format(f.amount))); }
     });
-    out.ledger.appendChild(row("Consultation", "Paid before your consultation, then credited toward your first order.", money.format(P.consultationFee)));
+    out.ledger.appendChild(row("Consultation", "Credited toward your first order", money.format(P.consultationFee)));
 
     var tot = document.createElement("tr");
     tot.className = "total";
-    var th = document.createElement("th"); th.scope = "row"; th.textContent = "Known so far";
+    var th = document.createElement("th"); th.scope = "row"; th.textContent = "Total so far";
     tot.appendChild(th);
     tot.appendChild(cell(subtotal != null ? money.format(subtotal) + " + fees" : "Set at consultation"));
     out.ledger.appendChild(tot);

@@ -376,3 +376,7 @@ dl dd { margin: .2rem 0 0; max-width: var(--measure); }
   .nav a { padding: .4rem .5rem; font-size: .9rem; }
 }
 .table-wrap + h2 { margin-top: 2.5rem; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+main ul, main ol { max-width: 68ch; }
+main li { margin-bottom: .35rem; }

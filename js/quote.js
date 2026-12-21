@@ -54,7 +54,7 @@
       if (bad && !firstBad) firstBad = n;
     });
     var agree = form.elements.agree;
-    setError("agree", agree.checked ? "" : "Confirm you understand estimates are not final prices.");
+    setError("agree", agree.checked ? "" : "Check this box to continue.");
     if (!agree.checked && !firstBad) firstBad = "agree";
 
     if (firstBad) {
