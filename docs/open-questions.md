@@ -1,0 +1,46 @@
+# Open questions (running list)
+
+_Updated 2026-12-21. Answer inline under each question, or tell Claude and it will update this file. ⚠️ = affects legality/compliance._
+
+## Business and brand
+1. What is the exact business name for the site: "World Class International", "United Melanations Civic Wellness Centers", or "United Melanin Civic Wellness Produce"? Is it a registered entity (LLC/corp/nonprofit), and in which state? ⚠️
+2. Who is the third-party supplier (name, Ghana registration)? Can we name them on the site?
+3. What is our role: (a) broker/consultant only, with the supplier or a separate importer handling import and sale; (b) the importer of record who resells; or (c) a referral/marketing site? This decides which licenses we need. ⚠️
+4. Who is the **FSVP importer** and the **importer of record** for each shipment? ⚠️
+5. Do you have a licensed U.S. customs broker and a food-import attorney yet? ⚠️
+6. Domain name, logo files (vector), brand colors?
+
+## Products
+7. The PDF lists fresh **pineapples, cassava, coconuts, plantains**. The chat lists mostly **shelf-stable pantry goods**. Should the site launch with both, or one first? (Recommendation: start with shelf-stable goods. Fresh produce needs USDA APHIS approval per fruit, and we did not find Ghana pineapple approved.) ⚠️
+8. Is each Ghanaian processor/packer **registered with FDA**? Can we get their registration numbers? ⚠️
+9. For canned/jarred items (canned beans, tomato sauces, stew base, shito, ginger/garlic paste): do the processors have **FDA FCE numbers and SID process filings**? ⚠️
+10. Does the shito contain fish or shrimp? (This affects allergen labeling and import alerts.) ⚠️
+11. Will the supplier provide per-lot lab tests: **Sudan dye** (palm oil), **aflatoxin** (groundnut paste, nuts, egusi/agushie), **Salmonella** (spices, prekese), **cyanide** (gari/cassava)? ⚠️
+12. Are products already labeled in English to FDA rules, or will we relabel in NY? (Relabeling or repacking in NY likely requires an Article 20-C license.) ⚠️
+13. Can the farms show **USDA Organic** certification? If not, we can't say "organic" anywhere. What is the basis for "non-GMO"? ⚠️
+14. What sizes/units for each product (bag weights, jar sizes, case counts)? What do "small / medium / large" mean in pounds or kilos?
+
+## Pricing
+15. Per-pound/kilo price for pineapple orders under 2,500?
+16. Prices or tiers for every other product?
+17. Dollar amounts (or ranges) for Production, Logistics/warehousing, and Shipping & Customs fees? Who pays duties?
+18. Should estimates be shown as a range ("est. $X–$Y") with a "non-binding estimate" disclaimer? (Recommended.) ⚠️
+19. $99 consultation fee: refundable? Credited toward an order? What does "negotiable" mean in practice? Paid online before booking? ⚠️
+20. Minimum order size? Who is the buyer: households, stores, restaurants, churches/community groups?
+
+## Logistics
+21. Port of entry: Port Newark/Elizabeth, or another? Which Ghana port: Tema or Takoradi?
+22. Full containers only, or consolidated/LCL shipments? Air freight for anything?
+23. Who stores goods in NY/NJ, and is that warehouse licensed (NYS Article 28-D, or Article 19 if refrigerated)? ⚠️
+24. Last-mile delivery in NYC, or pickup only? Which boroughs?
+25. Typical lead time from consultation to delivery? (Needed so the site doesn't over-promise.)
+
+## Website features
+26. Consultation booking: simple request form, or a calendar (Calendly, Cal.com)?
+27. Take payment online (Stripe/Square) for the $99 fee?
+28. Where should form submissions go (email address, Google Sheet, CRM)?
+29. Languages besides English (Twi, French)?
+30. Where should the site be hosted (GitHub Pages, Netlify, etc.)? Is the repo public or private?
+
+## Legal pages we will need (to be drafted, then reviewed by a lawyer)
+31. Terms of Service, Privacy Policy, consultation fee/refund policy, estimate disclaimer, accessibility statement. Do you have a lawyer who will review them? ⚠️
