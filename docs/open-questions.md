@@ -37,12 +37,12 @@ These three block the pineapple launch. Each one also appears in its own section
 
 ### Pineapple (focus product)
 P1. **Ghana pineapple USDA status.** Is fresh pineapple from Ghana listed as approved in USDA's ACIR database (acir.aphis.usda.gov)? I couldn't reach the site from this session. A customs broker can check in minutes. If it's not approved, fresh pineapple can't be imported. ⚠️
-P2. **Answered 2026-12-21:** keep the tiers. Buyers between about 6,300 and 9,999 will usually order 10,000 instead, so make sure the supplier can fill 10,000-unit orders.
+P2. **Answered 2026-12-21:** keep the tiers. Buyers between about 6,300 and 9,999 will usually move up to 10,000. **Owner confirmed the supplier can fill 10,000-unit orders.** The estimator shows the jump as a savings tip.
 P3. What's the per-pound/kilo rate for orders under 2,500, and roughly how much does a small, medium, or large pineapple weigh?
 P4. Variety (MD2, Smooth Cayenne, Sugarloaf)? Harvest seasons and how many fruits are available per harvest?
 P5. Is the price per unit FOB Ghana (buyer pays shipping from there), or delivered? This changes what the estimator adds on.
 P6. Which port in Ghana, which U.S. port, and who books the refrigerated containers?
-P7. Is there a minimum order to fill a refrigerated container (roughly 4,000 to 5,000 pineapples per 40-ft container, depending on size)?
+P7. How many pineapples fit in one refrigerated container for this supplier? (Correction 2026-12-21: a 40-ft reefer typically holds about 1,500–1,600 boxes of ~12 kg, roughly 10,000–14,000 fruit depending on size, not the 4,000–5,000 noted earlier. So the 10,000 tier is about one full container.) Is there a minimum order for a container?
 
 ### Buyers (from docs/buyer-profile.md)
 B1. Which buyer type matters most to you: grocery stores, churches/co-ops, restaurants, families, or wholesalers? The site currently leads with stores and community groups.
