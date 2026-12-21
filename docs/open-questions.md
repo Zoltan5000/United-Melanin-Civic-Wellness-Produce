@@ -7,11 +7,12 @@ _Updated 2026-12-21. Answer inline under each question, or tell Claude and it wi
 **What the owner promised the buyer:** "a website with logistical operations to begin pushing for both now and into next season harvest production logistics." The site should show buyers how ordering, packing and shipping work this season and next.
 
 ## Top priority (keep until answered)
-These three block the pineapple launch. Each one also appears in its own section below.
+These block the pineapple launch. Each one also appears in its own section below.
 
 1. **Quote form destination (W2).** **Decided 2026-12-21: Formspree (free, 50 requests/month) sending to the owner's email.** Waiting on: the owner signs up at formspree.io and sends the form ID. Switching to Web3Forms (250/month free) later is a one-line change.
 2. **USDA approval for fresh pineapple from Ghana (P1).** Still unconfirmed. The USDA ACIR database is blocked from this work session, so a customs broker needs to check. If it isn't approved, fresh pineapple can't be imported at all. ⚠️
 3. ~~**Price drop at 10,000 (P2).**~~ **Answered 2026-12-21:** keep the tiers; the estimator shows it as a savings tip.
+4. **Farm location (L1).** What does "Cape Coastal farms of West Africa" in the PDF mean? Are the farms around **Cape Coast, Ghana** (Central Region, Ghana's top pineapple area, home of Cape Coast Castle), elsewhere in Ghana, or in other West African countries? The site says just "Ghana" until this is confirmed. If farms are outside Ghana, import rules differ by country. ⚠️
 
 ### Farm location (added 2026-12-21)
 L1. **Where exactly are the farms?** The PDF says "Cape Coastal farms of West Africa", which earlier drafts read as Cape Coast, Ghana. Are they around Cape Coast (Central Region), elsewhere in Ghana, or in other West African countries? The site now just says "Ghana". If any farms are outside Ghana, the import rules (USDA approval, AGOA, FDA alerts) differ by country. ⚠️
